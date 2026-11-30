@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram Video Note Bots: 23 Tested, 11 Made a Real Circle</title>
+<meta name="description" content="I tested 23 Telegram video note bots with one 16:9 clip. Eleven sent back a real circle; ten cut off both edges and one added its logo.">
+<meta name="keywords" content="telegram video note bot, telegram round video bot, video to circle telegram, telegram video message from gallery, telegram circle video bot">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-video-note-bots-2026/">
+<meta property="og:title" content="Telegram Video Note Bots: 23 Tested, 11 Made a Real Circle">
+<meta property="og:description" content="23 round video bots, one test clip. Eleven made a real circle, most in under 30 seconds, and ten cut away 44% of the width.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-video-note-bots-2026/telegram-video-note-crops.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram Video Note Bots: 23 Tested, 11 Made a Real Circle", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "image": "https://charliemorrison.dev/blog/telegram-video-note-bots-2026/telegram-video-note-crops.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-video-note-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can Telegram turn a video from my gallery into a round video message?", "acceptedAnswer": {"@type": "Answer", "text": "Telegram's FAQ only describes recording one with the camera. To turn an existing video into a circle, people use a bot. In my test, 11 of the 15 bots that answered did it, most in under 30 seconds."}}, {"@type": "Question", "name": "Why is my round video cropped?", "acceptedAnswer": {"@type": "Answer", "text": "A round video is cut from a square. Most bots take the middle square of a wide video, so the sides are lost: 44% of the width for a 16:9 clip. One bot in my test, rvRobot, keeps the whole frame by adding black bars instead."}}, {"@type": "Question", "name": "How long can a Telegram video message be?", "acceptedAnswer": {"@type": "Answer", "text": "The Bot API describes a video note as \"up to 1 minute long\", and the three bots that state a length limit say the same, with a 20 MB cap on the file you send them. My 12-second clip came back at full length from every bot that answered."}}, {"@type": "Question", "name": "Will people see that the circle came from a bot?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you forward it as it is. Telegram's forward screen has a \"hide sender name\" option. With it on, the circle arrives without the bot's name."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram Video Note Bots: 23 Tested, 11 Made a Real Circle</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 30 November 2026 (tested 27–29 November 2026)</p>
+
+<p>Telegram's round video messages are made for the moment: you hold the button, the front camera records, the circle goes out. That's fine until the clip you want to send is already in your gallery. A birthday greeting someone filmed for you, a screen recording, a ten-second video you'd rather send as a circle than as a big rectangle with a play button.</p>
+
+<p>Dozens of bots promise to do that conversion. On 27 November 2026 I sent <code>/start</code> to 23 of them, and two nights later I sent one short clip of my own to the bots that answered. Eleven sent back a real round video message, ten of them in under a minute. What surprised me more was what most of them cut off, and the one that quietly added its logo to the file.</p>
+
+<h2>Why you need a bot for this</h2>
+
+<p>The Telegram app itself only describes recording a circle. Its <a href="https://telegram.org/faq" rel="noopener">FAQ</a> puts it like this: "Tap the icon once to switch to the camera and record a round video message." Nothing in that answer covers turning a video you already have into one.</p>
+
+<p>Bots work around it because the <a href="https://core.telegram.org/bots/api#sendvideonote" rel="noopener">Bot API</a> has a method just for this, <code>sendVideoNote</code>, which it describes as a way "to send a rounded square MPEG4 video up to 1 minute long". So a bot takes your normal video, cuts a square out of it, and sends that square back flagged as a video note. Telegram then shows it as a circle. The whole job is a crop and a re-encode, which is why I expected nearly every bot that answered to manage it.</p>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules down before the first message.</p>
+
+<ul>
+<li><strong>Which bots.</strong> Every bot Telegram's global search returned for <em>round video</em>, <em>circle video</em>, <em>video note</em> and <em>video message</em> that says in its name or description that it turns videos into circles. That gave 22. I left out two more: one transcribes voice messages and one has only a name, with no description at all.</li>
+<li><strong>The web.</strong> I added the first bot a web search named for the same job, a "Video To Circle" bot listed on Product Hunt. That made 23.</li>
+<li><strong>First contact.</strong> One <code>/start</code> on 27 November 2026, 15 seconds to answer, every silent chat re-read about 24 and 48 hours later.</li>
+<li><strong>The test.</strong> Every bot that answered got the same clip, sent the normal way, not as a file. I waited 90 seconds and read every chat again half an hour later. Three bots open with a language menu, so I picked English first. If a bot answered the clip with buttons, I pressed its circle option once.</li>
+<li><strong>What I never did.</strong> Pay, subscribe, join a channel or share my phone number. A bot that wanted one of those first counts as gated.</li>
+</ul>
+
+<p>The clip is my own, made for the test: 1280 &times; 720 pixels, 12 seconds, with sound, a seconds counter in the middle and the words LEFT and RIGHT at the two edges. That's the usual shape of a phone video turned sideways, and the edge marks show at a glance what a bot keeps and what it throws away.</p>
+
+<p>One bot didn't get the clip. Round_videobot's welcome says it's a bot "for anonymous upload of videos to the channel Round video". Sending my clip there would have meant submitting it for publication on someone else's channel, not converting it, so I counted it as a no.</p>
+
+<h2>Who answered</h2>
+
+<p>Fourteen of the 23 answered <code>/start</code> within 15 seconds. One more, round_video_message_bot, answered a minute later with a Russian menu: voice to music, video to circles, TikTok and Reels downloads. Seven stayed silent for two days, including VideoInCircleBot, which shows 1,288 monthly users. The bot from Product Hunt no longer exists.</p>
+
+<p>The welcomes were mostly honest about the job and its limits. krugabot and krug_videonotebot both say "up to 60 seconds" and "up to 20 MB". Video_telescopy_bot, in Russian, says it accepts clips up to a minute and lists its default output: 640 &times; 640 at a fixed quality setting. Circaton, a bot with 19 monthly users and a stingray mascot, promised circles "despite the length and resolution of the video".</p>
+
+<p>Profile size meant little. The biggest bot in the set, videotocirclebot, shows 44,396 monthly users and did the job. So did circaton with its 19.</p>
+
+<h2>What came back</h2>
+
+<p>Here is what the 15 bots did with the clip, counting only what arrived in the chat.</p>
+
+<table>
+<thead><tr><th>Bot</th><th>What came back</th><th>Round?</th></tr></thead>
+<tbody>
+<tr><td data-l="Bot">video_message_master_bot</td><td data-l="What came back">A 360 &times; 360 circle after 17 seconds, no text at all</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">RoundYourVideoBot</td><td data-l="What came back">A 640 &times; 640 circle after 18 seconds</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">Video_telescopy_bot</td><td data-l="What came back">A 640 &times; 640 circle after 19 seconds and "Done!" in Russian</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">circatonbot</td><td data-l="What came back">A 640 &times; 640 circle after 20 seconds</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">CirclensBot</td><td data-l="What came back">A 512 &times; 512 circle after 20 seconds, then an offer to message me "when new packs and effects arrive"</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">videotocirclebot</td><td data-l="What came back">A 400 &times; 400 circle after 21 seconds, with a frame and a logo baked into the file</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">krugabot</td><td data-l="What came back">A 640 &times; 640 circle after 21 seconds</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">RoundedClipBot</td><td data-l="What came back">A 640 &times; 640 circle after 24 seconds, then the line "Made by @RoundedClipBot"</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">krug_videonotebot</td><td data-l="What came back">A 512 &times; 512 circle after 31 seconds and a tip on hiding the bot's name</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">rvRobot</td><td data-l="What came back">"Your request submitted successfully!" and a status command, then a 240 &times; 240 circle after 59 seconds</td><td class="yes" data-l="Round?">Yes</td></tr>
+<tr><td data-l="Bot">VoiceConverterBot</td><td data-l="What came back">"What should I make from this video?" with two buttons; after I pressed "Video message", a 480 &times; 480 circle</td><td class="yes" data-l="Round?">Yes, after a tap</td></tr>
+<tr><td data-l="Bot">circle_tovideo_bot</td><td data-l="What came back">"Subscribe to the required channels and tap Check subscription"</td><td class="no" data-l="Round?">No</td></tr>
+<tr><td data-l="Bot">round_video_message_bot</td><td data-l="What came back">"You need to subscribe to these channels before using the bot" (in Russian)</td><td class="no" data-l="Round?">No</td></tr>
+<tr><td data-l="Bot">Video_NoteBot</td><td data-l="What came back">A message in Persian asking for a payment before use</td><td class="no" data-l="Round?">No</td></tr>
+<tr><td data-l="Bot">Round_videobot</td><td data-l="What came back">Not sent: it uploads videos to a public channel</td><td class="no" data-l="Round?">No</td></tr>
+</tbody>
+</table>
+
+<p>That's 11 of 15. Before the test I predicted at least 70% would manage it, and it held, but only just: without the one button press it would have been 10 of 15, two-thirds. Every circle kept the full 12 seconds and the sound. None of the bots trimmed the clip or dropped the audio, and none squeezed the picture to make it fit.</p>
+
+<p>The sizes varied more than I expected, from 240 to 640 pixels wide. A 240-pixel circle has about a seventh of the pixels of a 640-pixel one, so the same clip can come back sharp or soft depending on the bot.</p>
+
+<h2>What the circle cuts off</h2>
+
+<p>A circle is cut from a square, and a sideways phone video isn't square. So every bot has to choose: crop the sides or shrink the whole picture to fit.</p>
+
+<figure><img src="telegram-video-note-crops.jpg" alt="Top: the 1280 x 720 test frame with LEFT and RIGHT at the edges. Bottom: a centre-cropped circle without the edge words, rvRobot's circle with the whole frame and black bars, and videotocirclebot's square file with a dark frame, a paper-plane logo and the word TELEGRAM in the corners" width="1084" height="903" loading="lazy"><figcaption>The frame at 5 seconds: what I sent, a typical centre crop, rvRobot's whole frame, and videotocirclebot's file before the chat rounds it.</figcaption></figure>
+
+<p>Ten of the eleven took the middle square and threw the rest away. From a 1280 &times; 720 video that middle square is 720 pixels wide, so 44% of the width is gone. In my clip, LEFT and RIGHT disappeared in all ten. The counter in the middle survived every time. If your video has two people standing apart, or text near the edge, one of them won't be in the circle.</p>
+
+<p>rvRobot was the only one that kept the whole frame. It shrinks the video to fit and fills the top and bottom with black, so both edge words are still there. The price is size: its file is 240 &times; 240, the smallest in the test, and the picture inside the circle is smaller again because of the bars.</p>
+
+<p>videotocirclebot cropped the middle like the rest and then added something. Its file has a dark circular frame drawn into the video, a paper-plane icon in one corner and the word TELEGRAM along another. In the chat you mostly don't see it, because Telegram's circle hides the corners. Save the video or send it somewhere that shows the whole square, and the frame and logo come with it.</p>
+
+<h2>The "Forwarded from" problem</h2>
+
+<p>A circle made by a bot arrives in your chat with the bot. To send it to a friend you forward it, and a forwarded message normally carries the bot's name on top. Three of the bots know this is the part people care about and say how to get rid of it. krug_videonotebot sends the tip right after the circle: "To send this as your own message: Forward → choose a recipient → tap the forwarding preview → Hide sender name." VoiceConverterBot sends almost the same steps, and video_message_master_bot's profile points to a <code>/help</code> page for exactly this.</p>
+
+<figure><img src="telegram-video-note-hide-sender-tip.jpg" alt="Telegram Web chat with krug_videonotebot, shown as Circle, Telegram Video Messages, 1 354 users: To send this as your own message: Forward, choose a recipient, tap the forwarding preview, Hide sender name" width="512" height="250" loading="lazy"><figcaption>The tip krug_videonotebot sends after each circle.</figcaption></figure>
+
+<p>That option is Telegram's own. It arrived in version 8.0 in 2021, which <a href="https://telegram.org/blog/live-streams-forwarding-next-channel" rel="noopener">Telegram's announcement</a> describes as "options to remove captions from media and hide sender names when forwarding". With it on, the circle looks like one you recorded. RoundedClipBot's "Made by @RoundedClipBot" line is a separate message, so it stays behind when you forward only the circle.</p>
+
+<h2>Pay or join first</h2>
+
+<p>Four of the 15 didn't make a circle. Round_videobot I didn't test, for the reason above. The other three wanted something first, the usual asks on Telegram.</p>
+
+<ul>
+<li><strong>circle_tovideo_bot</strong> let me choose English first and then asked me to subscribe to "Channel 1" and tap "Check subscription".</li>
+<li><strong>round_video_message_bot</strong> answered the clip with "You need to subscribe to these channels before using the bot", two subscribe buttons and a "Continue" button. I didn't subscribe and didn't press "Continue".</li>
+<li><strong>Video_NoteBot</strong> asks for money up front, in Persian, both at <code>/start</code> and when you send a video. The payment would also unlock a set of its sister bots.</li>
+</ul>
+
+<p>VoiceConverterBot's question isn't a gate. It's mainly a voice-message bot, so it asks what you want, and its circle came on the first tap.</p>
+
+<p>So three of the fifteen put a price or a channel in front of the job, and the other eleven simply did it. For a Telegram bot category that's a good hit rate. Compare my <a href="/blog/telegram-photo-upscaler-bots-2026/">photo upscaler test</a>, where only two of ten returned a bigger picture.</p>
+
+<h2>Before you send a private video</h2>
+
+<p>A video you send to a bot leaves Telegram's own servers for the bot's. Telegram's <a href="https://core.telegram.org/bots" rel="noopener">bot overview</a> says so directly: "Bots are connected to their owner's server, which processes inputs and requests from users." rvRobot makes it visible: it gives your clip a ticket number and a status command, like a job in a queue. Video_telescopy_bot mentions a "cloud mode" that downloads incoming videos up to about 20 MB.</p>
+
+<p>Apart from a link to a public offer contract in Russian on round_video_message_bot's welcome, nothing in these chats said who runs the bot or what happens to the video afterwards. For a clip of your kids, that's worth a second thought.</p>
+
+<h2>Which one to use</h2>
+
+<p>If you just want a circle, <strong>video_message_master_bot</strong> was the quickest and quietest: 17 seconds, no text, no follow-up offers. Its circle is 360 pixels, which looks fine on a phone. For a sharper result, <strong>krugabot</strong> and <strong>Video_telescopy_bot</strong> sent 640-pixel circles in about 20 seconds, and krugabot also turns a circle back into a normal video.</p>
+
+<p>If the important part of your video is near the edges, use <strong>rvRobot</strong>. It's the only one that keeps the whole frame, at the cost of a small, soft circle. Or crop the video to a square yourself first, so you choose what goes in.</p>
+
+<p>Whatever you pick, turn on "Hide sender name" when you forward. That one setting decides whether the circle looks like yours.</p>
+
+<h2>Questions</h2>
+
+<details><summary>Can Telegram turn a video from my gallery into a round video message?</summary>
+<p>Telegram's FAQ only describes recording one with the camera. To turn an existing video into a circle, people use a bot. In my test, 11 of the 15 bots that answered did it, most in under 30 seconds.</p></details>
+
+<details><summary>Why is my round video cropped?</summary>
+<p>A round video is cut from a square. Most bots take the middle square of a wide video, so the sides are lost: 44% of the width for a 16:9 clip. One bot in my test, rvRobot, keeps the whole frame by adding black bars instead.</p></details>
+
+<details><summary>How long can a Telegram video message be?</summary>
+<p>The Bot API describes a video note as "up to 1 minute long", and the three bots that state a length limit say the same, with a 20 MB cap on the file you send them. My 12-second clip came back at full length from every bot that answered.</p></details>
+
+<details><summary>Will people see that the circle came from a bot?</summary>
+<p>Only if you forward it as it is. Telegram's forward screen has a "hide sender name" option. With it on, the circle arrives without the bot's name.</p></details>
+
+
+<div class="cta-box">
+<h3>A Telegram bot that asks for nothing</h3>
+<p>The free Party Game runs Truth or Dare, Never Have I Ever and Would You Rather as a Mini App inside Telegram. There's no premium tier and no channel to join first.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=videonotebots">Open the Party Game</a>
+<span class="alt">More bots I tested: <a href="/blog/telegram-converter-bots-2026/">Telegram converter bots</a>.</span>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-photo-upscaler-bots-2026/">Telegram photo upscaler bots: 29 tested, 2 made it bigger</a></li>
+<li><a href="/blog/telegram-converter-bots-2026/">Telegram converter bots: 96 messaged, 25 did the job</a></li>
+<li><a href="/blog/telegram-download-bots-tested-2026/">Telegram download bots, tested</a></li>
+<li><a href="/blog/telegram-text-to-speech-bots-2026/">Telegram text-to-speech bots</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>See Deleted Telegram Messages? I Tested 24 Bots</title>
+<meta name="description" content="24 Telegram bots promise to show deleted messages. 19 can be connected the official way, the biggest one wants a channel join first, and 4 share one template.">
+<meta name="keywords" content="telegram deleted messages bot, see deleted messages telegram, telegram deleted messages recovery, telegram business bot, save deleted messages telegram">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-deleted-messages-bots-2026/">
+<meta property="og:title" content="See Deleted Telegram Messages? I Tested 24 Bots">
+<meta property="og:description" content="I sent /start to 24 deleted-message bots. Most work through Telegram Business, none can bring back old messages, and a few are copies from a bot builder.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-deleted-messages-bots-2026/telegram-deleted-messages-bot-clone-no-business-flag.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "See Deleted Telegram Messages? I Tested 24 Bots", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "image": "https://charliemorrison.dev/blog/telegram-deleted-messages-bots-2026/telegram-deleted-messages-bot-clone-no-business-flag.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-deleted-messages-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you see deleted messages on Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "Not in Telegram itself. A connected business bot can show you a copy of a message deleted after you connected it, because it saved every message in that chat as it arrived. Anything deleted before that is gone."}}, {"@type": "Question", "name": "Do I need Telegram Premium to use a deleted messages bot?", "acceptedAnswer": {"@type": "Answer", "text": "Not since 8 May 2026. Telegram's Bot API changelog for that day says business bots can now manage accounts without a Premium subscription. Telegram Web still showed the Business entry as a Premium feature when I tested on 3 December 2026, so the phone app is the likelier route."}}, {"@type": "Question", "name": "Can a bot recover messages deleted months ago?", "acceptedAnswer": {"@type": "Answer", "text": "No. When a message is deleted, Telegram sends the bot only its ID, not its text. A bot that wasn't connected when the message arrived has no copy to show you."}}, {"@type": "Question", "name": "Are deleted messages bots safe?", "acceptedAnswer": {"@type": "Answer", "text": "They can only work by keeping a copy of your private chats on their owner's server. Of the 17 bots that answered me, 2 linked a privacy document: one keeps data until you ask for deletion, the other says data may go to \"authorised bodies\". Four were copies of one builder template. Of all 24, one says in its description that it needs to log in with your account."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>See Deleted Telegram Messages? I Tested 24 Bots</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 4 December 2026 (tested 3–4 December 2026)</p>
+
+<p>Someone sends you a message, you look away, and when you come back there's only "deleted" left in its place, or nothing at all. Telegram doesn't keep a copy for you. A whole set of bots promises to: "see deleted and edited messages", "I keep everything that disappears from your chats", "Did he delete the message?"</p>
+
+<p>I looked them up in Telegram's own search on 3 December 2026, found 24 bots that say they do this job, and sent each one <code>/start</code>. Before that, I read one public flag on every bot's account that tells you whether it can do the job at all. I didn't connect any of them to my account, and below I explain why you might not want to either.</p>
+
+<h2>How a bot can see a deleted message</h2>
+
+<p>An ordinary Telegram bot can't. The <a href="https://core.telegram.org/bots/api#update" rel="noopener">Bot API's list of updates</a> has an event for an edited message, but the only event for a deleted one is <code>deleted_business_messages</code>: "Messages were deleted from a connected business account." So the bot has to be connected to your account first.</p>
+
+<p>That connection is a Telegram Business feature. You add a bot in your settings, pick which chats it covers, and from then on it receives the messages in those chats as they arrive. Until this spring it needed Telegram Premium. The <a href="https://core.telegram.org/bots/api-changelog" rel="noopener">Bot API changelog</a> entry for 8 May 2026 says: "Allowed Business Bots to manage user accounts without a Telegram Premium subscription." Telegram's <a href="https://core.telegram.org/api/bots/connected-business-bots" rel="noopener">page on connected business bots</a> puts it as "Connecting a business bot does not require Telegram Premium".</p>
+
+<p>Now the part the bots don't put in their welcome messages. When something is deleted, the update Telegram sends the bot holds only the <a href="https://core.telegram.org/bots/api#businessmessagesdeleted" rel="noopener">IDs of the deleted messages</a>: the chat, the connection, a list of numbers. No text. A bot can show you what was deleted only because it already saved a copy of every message that came into that chat. That has three consequences:</p>
+
+<ul>
+<li>Nothing deleted before you connected the bot can come back. There's no copy of it anywhere the bot can reach.</li>
+<li>To catch the one message someone deletes, the bot keeps all the ones they don't.</li>
+<li>Those copies sit on the bot owner's server, not in Telegram.</li>
+</ul>
+
+<p>The same page says only one business bot can be connected to an account at a time, and that a bot has to carry a flag called <code>bot_business</code>: "trying to connect a non-business bot will emit a BOT_BUSINESS_MISSING error." That flag is public. Anyone can read it.</p>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules and my guesses down before I looked at a single result.</p>
+
+<ul>
+<li><strong>Where the bots came from:</strong> Telegram's global search, five queries: "deleted messages", "deleted messages bot", "save deleted", "recover messages", and the Russian for "deleted messages", because many of these bots are made for Russian-speaking users. 27 bots came back. I counted a bot only if its name or description said it saves, shows or recovers deleted or edited messages. Three didn't (a test build, an app info bot and a nameless one), which left 24.</li>
+<li><strong>The flag:</strong> read from each bot's public account data, with nothing sent to it.</li>
+<li><strong>The message:</strong> one <code>/start</code> in a private chat, then 15 seconds to answer. I didn't press buttons, open mini apps, join channels, share my phone number or connect anything.</li>
+<li><strong>Guesses, written first:</strong> at most half of the bots would have the flag; at least one would ask for my phone number or a login code; and at least 70% of the bots that answered would point me to the business connection first.</li>
+</ul>
+
+<p>Two guesses missed and one hit, as you'll see below.</p>
+
+<h2>Most of them can be connected</h2>
+
+<p>19 of the 24 bots carry the <code>bot_business</code> flag. I had guessed half at most. So this genre is mostly built on the official route, not on tricks.</p>
+
+<p>The five without it can't be connected as business bots at all: RecovBot, Save_DeletedBot, messages_deleted_bot, deleted_messages1_bot and save_deleted_msg_bot. The last one says so in its own description: "This bot needs to LOGIN WITH YOUR ACCOUNT". A bot that wants to log in as you is asking for a different thing: your whole account, not a set of chats. It didn't answer my <code>/start</code>, and neither did three of the other four.</p>
+
+<h2>What 24 bots said to /start</h2>
+
+<p>17 answered within 15 seconds, 7 stayed silent, and none had been deleted. A day later the seven were still silent. Here is every bot, with the monthly user count Telegram shows on its profile where there is one.</p>
+
+<table>
+<thead><tr><th>Bot</th><th>Users</th><th>Flag</th><th>First reply</th></tr></thead>
+<tbody>
+<tr><td data-l="Bot">asavers_bot</td><td data-l="Users">23,585</td><td class="yes" data-l="Flag">Yes</td><td class="no" data-l="First reply">Subscribe to our channel first (in Russian)</td></tr>
+<tr><td data-l="Bot">notspybot</td><td data-l="Users">14,518</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">"Connect for free" in its mini app; links a data policy</td></tr>
+<tr><td data-l="Bot">SledChataBot</td><td data-l="Users">1,057</td><td class="yes" data-l="Flag">Yes</td><td class="no" data-l="First reply">Subscribe to our channel first (in Russian)</td></tr>
+<tr><td data-l="Bot">SafettyRoBot</td><td data-l="Users">740</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">Three steps to "Chat automation" (in Russian); links privacy and terms</td></tr>
+<tr><td data-l="Bot">ZorgeDeal_Bot</td><td data-l="Users">369</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">"One Telegram setting is needed, about a minute"</td></tr>
+<tr><td data-l="Bot">rekeepbot</td><td data-l="Users">235</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">One button: connect in its mini app</td></tr>
+<tr><td data-l="Bot">L1styk_bot</td><td data-l="Users">49</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">"Works without Telegram Premium", a Connect button and eight more</td></tr>
+<tr><td data-l="Bot">GetAmberBot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">"Connect Amber", which opens your settings</td></tr>
+<tr><td data-l="Bot">Delmezbot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">A how-to picture, "Enable bot", and a Subscribe button next to it</td></tr>
+<tr><td data-l="Bot">Deletedmessagesbott_bot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">The shared template: select "Chat automation"</td></tr>
+<tr><td data-l="Bot">NotSpyRobot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">The shared template</td></tr>
+<tr><td data-l="Bot">messagesmals_bot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">The shared template</td></tr>
+<tr><td data-l="Bot">deleted_messages1_bot</td><td data-l="Users">&mdash;</td><td class="no" data-l="Flag">No</td><td class="no" data-l="First reply">The shared template, for a bot Telegram won't connect</td></tr>
+<tr><td data-l="Bot">SaveDelMsgBot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">"Instructions: /help", "everything is free" (in Russian)</td></tr>
+<tr><td data-l="Bot">ghostmsg_robot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">"You are not connected", open the mini app (in Russian)</td></tr>
+<tr><td data-l="Bot">PontGramBot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="no" data-l="First reply">"PontGram works for channel subscribers"</td></tr>
+<tr><td data-l="Bot">ogonektg_robot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="mid" data-l="First reply">A language menu (a chat streaks bot that also tracks deletions)</td></tr>
+<tr><td data-l="Bot">Deleted_SMS1_bot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="no" data-l="First reply">Silent</td></tr>
+<tr><td data-l="Bot">notspyybot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="no" data-l="First reply">Silent</td></tr>
+<tr><td data-l="Bot">save_deleted_bot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="Flag">Yes</td><td class="no" data-l="First reply">Silent</td></tr>
+<tr><td data-l="Bot">RecovBot</td><td data-l="Users">&mdash;</td><td class="no" data-l="Flag">No</td><td class="no" data-l="First reply">Silent</td></tr>
+<tr><td data-l="Bot">Save_DeletedBot</td><td data-l="Users">&mdash;</td><td class="no" data-l="Flag">No</td><td class="no" data-l="First reply">Silent</td></tr>
+<tr><td data-l="Bot">messages_deleted_bot</td><td data-l="Users">&mdash;</td><td class="no" data-l="Flag">No</td><td class="no" data-l="First reply">Silent</td></tr>
+<tr><td data-l="Bot">save_deleted_msg_bot</td><td data-l="Users">&mdash;</td><td class="no" data-l="Flag">No</td><td class="no" data-l="First reply">Silent (wants to log in as you)</td></tr>
+</tbody>
+</table>
+
+<p>Of the 17 that answered, 13 sent me straight to the connection: a button that opens your Telegram settings, a mini app, or written steps. That's 76%, so the third guess hit. Nobody asked for a phone number or a login code, so the second one missed. The only bot that says it logs in as you was silent.</p>
+
+<p>The biggest bot of the lot, asavers_bot with 23,585 monthly users, answers <code>/start</code> with nothing but a channel invite and a "Check subscription" button. Two smaller ones do the same. You join a channel before you learn anything about what happens to your messages.</p>
+
+<figure><img src="telegram-deleted-messages-bot-channel-gate.jpg" alt="Telegram Web chat with Saver - Удаленные сообщения, 23,585 users: the only reply to /start asks, in Russian, to subscribe to its Telegram channel and press a button to check the subscription" width="710" height="365" loading="lazy">
+<figcaption>The biggest bot I found answers <code>/start</code> with a channel gate. Telegram Web, 3 December 2026.</figcaption></figure>
+
+<h2>Four bots, one template</h2>
+
+<p>Four of the bots answered with the same welcome, word for word: "This bot is designed to help you in your chats", followed by the same two features and the same instruction to select "Chat automation" and type the bot's name. Three of them add a button called "Create your own bot" that leads to a bot builder, creator.dialogspy.bot. A fifth bot, Delmezbot, uses a close variant of the same text.</p>
+
+<p>So some of these aren't separate products. They're copies made in a builder, under different names, by whoever set them up. When you connect one, you're trusting the person behind that copy and the builder's platform, and the bot's profile names neither.</p>
+
+<p>One of the copies, deleted_messages1_bot, doesn't have the <code>bot_business</code> flag. Its welcome picture walks you through the settings step by step, and Telegram's documentation says the last step will fail with BOT_BUSINESS_MISSING. It's a bot whose own instructions can't work.</p>
+
+<figure><img src="telegram-deleted-messages-bot-clone-no-business-flag.jpg" alt="Telegram Web chat with deleted_message_bot: a three-step picture (open profile management, find Chatbots, type @deleted_messages1_bot and tap Add), the shared welcome text telling you to select Chat automation, and buttons Connect, How does the bot work? and Create your own bot" width="710" height="840" loading="lazy">
+<figcaption>A builder copy without the business flag, giving setup steps Telegram will refuse. Telegram Web, 3 December 2026.</figcaption></figure>
+
+<h2>What came the next day</h2>
+
+<p>I re-read every chat about a day after the test. <code>/start</code> was the only thing I ever sent. Six of the 17 bots that answered wrote again on their own, all within nine hours.</p>
+
+<ul>
+<li><strong>Four were reminders to connect.</strong> Ghost wrote after five minutes, ogonek twice in the first hour, Delmezbot after an hour and Amber after about nine. Delmezbot went for worry: "Someone may have deleted messages today, and you wouldn't have seen it." Amber and ogonek were plainer, and accurate: "Amber isn't connected yet, so it isn't saving anything", and "Until the bot is connected, deleted messages are gone for good."</li>
+<li><strong>PontGram advertised a new feature.</strong> Two people agree to it, and each then sees "whether the other person is chatting right now, and with whom" and when they were last active. It says this works only with mutual consent and can be turned off.</li>
+<li><strong>SledChataBot sent a second channel gate.</strong> It had already answered <code>/start</code> with one. Six hours later, in Russian: subscribe to our channel to keep using the bot; "monitoring isn't interrupted: the archive is written as usual, and everything accumulated will arrive right after you subscribe." I never connected it, so it had nothing of mine to archive. This looks like a broadcast to everyone who ever pressed Start. Read literally, it tells a connected user that their chats are being stored and held back until they join the channel.</li>
+</ul>
+
+<h2>What you hand over when you connect one</h2>
+
+<p>When you connect a business bot, Telegram lets you choose what it may do. The Bot API's list of <a href="https://core.telegram.org/bots/api#businessbotrights" rel="noopener">business bot rights</a> runs to 14 items. Besides replying and marking messages as read, a bot can be allowed to delete all private messages in the chats it manages, change your name, bio, profile photo and username, post stories for you, and move the Telegram Stars your account receives to its own. Look at what you're ticking. A bot that only shows deleted messages needs none of these.</p>
+
+<p>Two of the 17 bots that answered linked a privacy document in their first message. NotSpyBot's is a four-page PDF in Russian, dated 3 September 2025. It lists what it collects, including "message history, deleted messages, edits, media", and says monitoring data is kept as long as needed to run the service and "indefinitely until the user requests deletion". The owner isn't named; the law of "the Administrator's country of residence" applies, without saying which country that is.</p>
+
+<p>SafeBot's privacy page says it was written with Russia's personal data law in mind (Federal Law No. 152-FZ) and names its operator only as "the Safety Bot service". The data it lists includes "messages in the chats of the connected business account", and it says data may be passed to infrastructure providers, payment partners and "authorised bodies" when necessary. Its terms page is dated "{date}", a template placeholder nobody filled in. The same terms put "revealing content" among the paid features.</p>
+
+<p>There's also the person who deleted the message. They took it back on purpose. The bot keeps a copy of their messages on a server they've never heard of, and several of these bots advertise exactly that. NotSpy's own welcome picture reads "Did he delete the message?" That's between you and them. Just know it's what the product does.</p>
+
+<h2>What you can do instead</h2>
+
+<ul>
+<li><strong>Ask.</strong> If the message mattered, the person who deleted it is the only one who still knows what it said.</li>
+<li><strong>Keep what matters yourself.</strong> Forward an important message to Saved Messages, or take a screenshot, when it arrives. That's the same thing these bots do, without a stranger holding the copy.</li>
+<li><strong>If you connect a bot anyway:</strong> give it only the chats you care about, tick only the rights it needs, and read its privacy page first. If it has none, that tells you something.</li>
+<li><strong>Disconnecting:</strong> Telegram's documentation describes a bar that apps show on every chat a business bot manages, with buttons to pause the bot there or take the chat away from it, and the bot itself can be removed in the same settings screen where you added it. The bots' own instructions put that screen under your profile settings, as "Chatbots" or "Chat automation". I haven't walked through this on a phone myself. On Telegram Web the Business entry still opened a Premium offer when I looked, so the phone app is the likelier place to find it.</li>
+</ul>
+
+<p>For the record, my own account has no business bot connected. I checked with Telegram's <code>account.getConnectedBots</code> call after the test: zero.</p>
+
+<h2>Questions</h2>
+
+<details><summary>Can you see deleted messages on Telegram?</summary>
+<p>Not in Telegram itself. A connected business bot can show you a copy of a message deleted after you connected it, because it saved every message in that chat as it arrived. Anything deleted before that is gone.</p></details>
+
+<details><summary>Do I need Telegram Premium to use a deleted messages bot?</summary>
+<p>Not since 8 May 2026. Telegram's Bot API changelog for that day says business bots can now manage accounts without a Premium subscription. Telegram Web still showed the Business entry as a Premium feature when I tested on 3 December 2026, so the phone app is the likelier route.</p></details>
+
+<details><summary>Can a bot recover messages deleted months ago?</summary>
+<p>No. When a message is deleted, Telegram sends the bot only its ID, not its text. A bot that wasn't connected when the message arrived has no copy to show you.</p></details>
+
+<details><summary>Are deleted messages bots safe?</summary>
+<p>They can only work by keeping a copy of your private chats on their owner's server. Of the 17 bots that answered me, 2 linked a privacy document: one keeps data until you ask for deletion, the other says data may go to "authorised bodies". Four were copies of one builder template. Of all 24, one says in its description that it needs to log in with your account.</p></details>
+
+<div class="cta-box">
+<h3>Looking for something to do with your Telegram chats?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=deletedbots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-who-viewed-my-profile-bots-2026/">Who viewed my Telegram profile? I tested 32 bots</a></li>
+<li><a href="/blog/anonymous-telegram-bots-see-your-username/">"Anonymous" Telegram bots still see your @username</a></li>
+<li><a href="/blog/anonymous-message-apps-telegram-2026/">AnonyMeetBot review: I tested 11 anonymous Telegram bots</a></li>
+<li><a href="/blog/telegram-temp-mail-bots-2026/">Temp mail Telegram bots: 65 messaged, 8 delivered fast</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+</footer>
+</body>
+</html>

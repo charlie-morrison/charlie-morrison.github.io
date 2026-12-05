@@ -5,16 +5,16 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>"Anonymous" Telegram Bots Still See Your @Username</title>
-<meta name="description" content="Press Start and six identity fields reach the bot operator: ID, first name, @username, language, Premium status. I read the raw payload from my own bot's queue.">
+<title>Can People See Your Name on Telegram? Bots See More</title>
+<meta name="description" content="Telegram has 14 privacy settings and none covers your name or @username. Anyone you chat with sees them, and every bot gets them when you press Start.">
 <meta name="keywords" content="anonymous Telegram bots privacy, what data do Telegram bots collect, Telegram user id permanent, Telegram bot sees username, anonymous message bot safe, Telegram getUpdates from field">
 <link rel="canonical" href="https://charliemorrison.dev/blog/anonymous-telegram-bots-see-your-username/">
-<meta property="og:title" content="&quot;Anonymous&quot; Telegram Bots Still See Your @Username">
-<meta property="og:description" content="Anonymous to the friend reading your confession. Fully identified to whoever runs the bot, and correlatable across every other bot they run. Here is the raw payload.">
+<meta property="og:title" content="Can People See Your Name on Telegram? Bots See More">
+<meta property="og:description" content="No privacy setting hides your name or @username on Telegram. I read all 14 on my account, then read what a bot receives when you press Start.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://charliemorrison.dev/blog/anonymous-telegram-bots-see-your-username/start-payload.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"\"Anonymous\" Telegram Bots Still See Your @Username","datePublished":"2026-08-15","dateModified":"2026-08-15","image":"https://charliemorrison.dev/blog/anonymous-telegram-bots-see-your-username/start-payload.png","author":{"@type":"Person","name":"Charlie Morrison"},"publisher":{"@type":"Organization","name":"Charlie Morrison Digital"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a Telegram bot see my phone number?","acceptedAnswer":{"@type":"Answer","text":"Not from a normal message. Phone numbers only reach a bot if you explicitly tap a Share phone number contact button, which is a separate, visible consent step. The six fields in a standard /start do not include it."}},{"@type":"Question","name":"Can a bot see my real name if I have not set one?","acceptedAnswer":{"@type":"Answer","text":"It sees your first_name field, which is whatever text is on your Telegram account, real or not. It is not verified and it is not sourced from anywhere else."}},{"@type":"Question","name":"Is my Telegram user ID different for each bot?","acceptedAnswer":{"@type":"Answer","text":"No. It is one permanent number per account, identical across every bot you interact with. That is what makes cross-bot correlation possible without any hacking."}},{"@type":"Question","name":"Does deleting the chat with a bot delete my data on their side?","acceptedAnswer":{"@type":"Answer","text":"No. Deleting the chat clears your view of it. Anything the operator already stored on their own server is untouched, and there is no mechanism in the Bot API that tells them to remove it."}},{"@type":"Question","name":"Are anonymous message bots safe to use?","acceptedAnswer":{"@type":"Answer","text":"Safe from the friend receiving your message, yes. That part works as advertised. Not anonymous from whoever runs the bot, who has your ID, handle and a permanent way to message you. Pick bots run by someone identifiable, and use them from an account with no username."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Can People See Your Name on Telegram? Bots See More","datePublished":"2026-08-15","dateModified":"2026-12-05","image":"https://charliemorrison.dev/blog/anonymous-telegram-bots-see-your-username/start-payload.png","author":{"@type":"Person","name":"Charlie Morrison"},"publisher":{"@type":"Organization","name":"Charlie Morrison Digital"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can people see my name on Telegram?","acceptedAnswer":{"@type":"Answer","text":"Yes. Telegram has privacy settings for your phone number, profile photo, bio, birthday and last-seen time, but none for your name or @username. Anyone who sees a message from you sees your name, and a public @username can be found in global search."}},{"@type":"Question","name":"What does \"The account was hidden by the user\" mean on Telegram?","acceptedAnswer":{"@type":"Answer","text":"It means the person who sent the original message has set Forwarded Messages to hide their account. The forward still shows their name as plain text, but it doesn't link to their profile."}},{"@type":"Question","name":"Can a Telegram bot see my phone number?","acceptedAnswer":{"@type":"Answer","text":"Not from a normal message. Phone numbers only reach a bot if you explicitly tap a Share phone number contact button, which is a separate, visible consent step. The six fields in a standard /start do not include it."}},{"@type":"Question","name":"Can a bot see my real name if I have not set one?","acceptedAnswer":{"@type":"Answer","text":"It sees your first_name field, which is whatever text is on your Telegram account, real or not. It is not verified and it is not sourced from anywhere else."}},{"@type":"Question","name":"Is my Telegram user ID different for each bot?","acceptedAnswer":{"@type":"Answer","text":"No. It is one permanent number per account, identical across every bot you interact with. That is what makes cross-bot correlation possible without any hacking."}},{"@type":"Question","name":"Does deleting the chat with a bot delete my data on their side?","acceptedAnswer":{"@type":"Answer","text":"No. Deleting the chat clears your view of it. Anything the operator already stored on their own server is untouched, and there is no mechanism in the Bot API that tells them to remove it."}},{"@type":"Question","name":"Are anonymous message bots safe to use?","acceptedAnswer":{"@type":"Answer","text":"Safe from the friend receiving your message, yes. That part works as advertised. Not anonymous from whoever runs the bot, who has your ID, handle and a permanent way to message you. Pick bots run by someone identifiable, and use them from an account with no username."}}]}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
@@ -28,7 +28,7 @@ p{margin-bottom:16px;color:#333}
 ul,ol{margin:0 0 16px 24px;color:#333}
 li{margin-bottom:8px}
 figure{margin:28px 0}
-figure img{width:100%;border-radius:10px;border:1px solid #e0e0e0}
+figure img{width:100%;height:auto;border-radius:10px;border:1px solid #e0e0e0}
 figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
 code{background:#f4f4f8;padding:2px 6px;border-radius:4px;font-size:.92em}
 pre{background:#0f172a;color:#e2e8f0;padding:16px 18px;border-radius:10px;overflow-x:auto;margin:20px 0;font-size:.9em;line-height:1.55}
@@ -53,8 +53,10 @@ footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-
 <body>
 <nav><a href="/">Charlie Morrison Digital</a></nav>
 <article>
-<h1>"Anonymous" Telegram Bots Still See Your @Username</h1>
-<div class="meta">By Charlie Morrison &middot; August 15, 2026 &middot; 8 min read</div>
+<h1>Can People See Your Name on Telegram? Bots See More</h1>
+<div class="meta">By Charlie Morrison &middot; August 15, 2026 &middot; updated December 5, 2026 &middot; 8 min read</div>
+
+<p class="note"><strong>Short answer:</strong> yes. Telegram lets you hide your phone number, photo, bio and last seen, but there is no setting for your name or your @username. Anyone who sees a message from you sees the name on your account, and anyone can find a public @username. Bots get both, plus more, the moment you press Start. <a href="#name">How I checked</a>.</p>
 
 <p>Earlier this summer I <a href="/blog/anonymous-message-apps-telegram-2026/">pressed Start on eleven anonymous-message bots</a> to find out how many still worked. Four replied. That post answers a practical question, which of these things is alive, and it is the most-read thing on this site.</p>
 
@@ -123,6 +125,24 @@ footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-
 
 <p>But the languages are the interesting part, and they line up with the payload story. Four of the seven were not English speakers. Every one of them was handed the same six fields, and none of them saw so much as an error message in return.</p>
 
+<h2 id="name">Can people see your name on Telegram?</h2>
+
+<p>Bots are one audience. People are the other, and most of the searches that land on this page ask about them: can someone see my name, my username, my number? So on 5 December 2026 I read every privacy setting on my own account through Telegram&rsquo;s API, read-only, without changing anything.</p>
+
+<figure><img src="telegram-privacy-keys-no-name-setting.png" alt="Terminal output: 14 Telegram privacy keys read from my account on 5 December 2026, from About and AddedByPhone to StatusTimestamp and VoiceMessages, with PhoneNumber set to Nobody, and a final line saying first_name, last_name and username have no privacy key" width="720" height="546" loading="lazy">
+<figcaption>Every privacy key on my account, read on 5 December 2026. Nothing on the list covers a name or a username.</figcaption></figure>
+
+<p>There are 14, and the <a href="https://core.telegram.org/type/InputPrivacyKey" rel="noopener">API documentation</a> lists the same 14: who sees your phone number, profile photo, bio, birthday and exact last-seen time, who can call you, invite you to groups or send you voice messages, and whether messages you forward link back to you, plus newer ones for gifts, paid messages and music. Your first name, last name and @username aren&rsquo;t on the list. There is no switch for them, so in practice:</p>
+
+<ul>
+<li><strong>Your name is visible to anyone who sees a message from you</strong>: the person you write to, everyone in a group you post in, readers of channel comments. It&rsquo;s whatever you typed into your profile. Nothing checks that it&rsquo;s real.</li>
+<li><strong>Your @username, if you set one, is public.</strong> Telegram&rsquo;s <a href="https://telegram.org/faq" rel="noopener">FAQ</a> says people can find you by it in global search and message you without knowing your number, and advises against setting one if that bothers you. You can delete it.</li>
+<li><strong>Your phone number is the one thing hidden by default.</strong> The FAQ says it&rsquo;s visible only to people you&rsquo;ve added as contacts, and you can narrow that to nobody, as I have. The catch it spells out: anyone who already has your number saved will see it anyway.</li>
+<li><strong>&ldquo;The account was hidden by the user&rdquo;</strong> on a forwarded message is the Forwards setting. The forward still carries the sender&rsquo;s name as plain text (the API has a separate <code>from_name</code> field for it), but it doesn&rsquo;t link to their account.</li>
+</ul>
+
+<p>Bots are where it goes further. A bot can&rsquo;t see your phone number unless you tap a button that shares it, but on <code>/start</code> it gets your name, your @username and a permanent ID that is the same in every bot you use. ThatThat&rsquo;s what the rest of this post measured.rsquo;s what the read above shows.</p>
+
 <h2>What you can actually do about it</h2>
 
 <p>Realistic list, in order of how much it buys you.</p>
@@ -165,6 +185,12 @@ footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-
 <h2>FAQ</h2>
 
 <div class="faq">
+<details><summary>Can people see my name on Telegram?</summary>
+<p>Yes. Telegram has privacy settings for your phone number, profile photo, bio, birthday and last-seen time, but none for your name or @username. Anyone who sees a message from you sees your name, and a public @username can be found in global search.</p></details>
+
+<details><summary>What does &ldquo;The account was hidden by the user&rdquo; mean on Telegram?</summary>
+<p>It means the person who sent the original message has set Forwarded Messages to hide their account. The forward still shows their name as plain text, but it doesn't link to their profile.</p></details>
+
 <details><summary>Can a Telegram bot see my phone number?</summary>
 <p>Not from a normal message. Phone numbers only reach a bot if you explicitly tap a "Share phone number" contact button, which is a separate, visible consent step. The six fields in a standard <code>/start</code> do not include it.</p></details>
 

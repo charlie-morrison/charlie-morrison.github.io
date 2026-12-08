@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram Rename and Thumbnail Bots: 25 Tested, 3 Worked</title>
+<meta name="description" content="I sent 25 Telegram rename and thumbnail bots my own files. 11 never answered, 9 wanted a channel join, and one changed a cover without taking a copy.">
+<meta name="keywords" content="telegram rename bot, file rename bot telegram, telegram thumbnail changer bot, change video thumbnail telegram, telegram video cover">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-rename-thumbnail-bots-2026/">
+<meta property="og:title" content="Telegram Rename and Thumbnail Bots: 25 Tested, 3 Worked">
+<meta property="og:description" content="25 rename and thumbnail bots, tested with my own files: who answered, who gated, and the one that changed a video cover without a copy.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-rename-thumbnail-bots-2026/telegram-thumbnail-bot-same-file-new-cover.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram Rename and Thumbnail Bots: 25 Tested, 3 Worked", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "image": "https://charliemorrison.dev/blog/telegram-rename-thumbnail-bots-2026/telegram-thumbnail-bot-same-file-new-cover.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-rename-thumbnail-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I change a video's thumbnail in Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "In a channel, open the video editor and use Edit Cover, which Telegram added in February 2025. In a private chat there's no built-in option, but a bot can resend your video with a cover attached. Of the four thumbnail bots I tested, SetThumbnailBot was the only one that did it without asking me to join a channel first."}}, {"@type": "Question", "name": "Can I rename a file after sending it on Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "Not inside Telegram. A bot can do it, but the Bot API has no way to rename a file it already has, so the bot downloads your file and uploads it again under the new name. RenamioBot did that for me and the bytes came back unchanged."}}, {"@type": "Question", "name": "Are Telegram rename bots safe?", "acceptedAnswer": {"@type": "Answer", "text": "Every renamer holds a copy of your file while it works, because that's the only way to rename. Most of the ones I tried didn't work anyway: 9 of the 14 renamer bots never answered, and channel-join gates were the most common first reply among the bots that did."}}, {"@type": "Question", "name": "Why doesn't my new video cover show?", "acceptedAnswer": {"@type": "Answer", "text": "A bot's cover is attached to the message, not baked into the video file. In my test Telegram Web showed the video's first frame instead of the cover, with autoplay on and with it off. I didn't test Telegram's phone or desktop apps."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram Rename and Thumbnail Bots: 25 Tested, 3 Worked</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 8 December 2026 (tested 7–8 December 2026)</p>
+
+<p>Two small jobs Telegram won't do for you in a private chat: give a file a new name, and put a different picture on the front of a video. Telegram's own search turns up dozens of bots for both. Most of the ones I tried never got as far as doing the job.</p>
+
+<p>I tested 25 of them in December 2026 with my own files: a 12-second test clip and a bright magenta cover I made for the purpose, so there was no way to mistake it for a frame of the video. I wanted to know three things. Does the bot do the job? What does it ask for first? And does it need your file at all, or can it change the picture without ever holding a copy?</p>
+
+<h2>What Telegram does on its own, and what a bot can change</h2>
+
+<p>Telegram added its own cover tool in February 2025. The <a href="https://telegram.org/blog/ai-sticker-search-video-improvements" rel="noopener">update post</a> says you can "choose a frame to use as a cover photo for videos you post in channels" through 'Edit Cover' in the video editor. That's channels (and stories). In a private chat or a group you send the video with whatever thumbnail your app makes.</p>
+
+<p>Bots got the same ability the same day. <a href="https://core.telegram.org/bots/api-changelog" rel="noopener">Bot API 8.3</a> added a <code>cover</code> field to videos, "a message-specific cover". The <a href="https://core.telegram.org/bots/api#sendvideo" rel="noopener">sendVideo method</a> accepts it as a file ID of something already on Telegram's servers, which is the option the docs recommend. So a bot can send your own video back to you, untouched, with a new picture attached to the message.</p>
+
+<p>The older route is the <code>thumbnail</code> parameter, and it comes with a condition. The docs say it's "ignored if the file is not uploaded using multipart/form-data", and under <a href="https://core.telegram.org/bots/api#sending-files" rel="noopener">sending files</a>: "It is not possible to resend thumbnails." A bot that changes a thumbnail this way has to download your video and upload it again, which means it holds a copy.</p>
+
+<p>Renaming has no shortcut like that. The <a href="https://core.telegram.org/bots/api#senddocument" rel="noopener">sendDocument method</a> lets a bot resend a file by its ID and change the caption, but it has no parameter for the file's name. The name comes with the upload. So a renamer has to download your file and upload it again under the new name, and for a moment at least, your file sits on its server.</p>
+
+<p>I checked that with RenamioBot, the one renamer that took my test file. It works on one screen that it edits as you go. Two taps and the new name (it adds the extension itself) got me a "Before / After" review, and "Start renaming" sent back <code>charliemorrison-renamed-1207.txt</code>. The bytes were identical to my original (same SHA-256 hash), but it was a new document with a new ID: a fresh upload. It also deleted the message where I typed the new name, which keeps the chat tidy but means my side of the conversation is gone.</p>
+
+<figure><img src="telegram-rename-bot-before-after-review.jpg" alt="RenamioBot in Telegram Web: a Review names screen showing Before charliemorrison-rename-test-1207.txt and After charliemorrison-renamed-1207.txt, with a Start renaming button" width="674" height="570" loading="lazy"><figcaption>RenamioBot's review screen before it renames anything. The file it sent back had the same bytes as mine under a new document ID (tested 7 December 2026).</figcaption></figure>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules and my guesses down before I sent anything.</p>
+
+<ul>
+<li><strong>Where the bots came from:</strong> Telegram's global search for "rename bot", "file rename", "rename file", "renamer", "thumbnail changer", "change thumbnail", and the Russian and Ukrainian for "rename file". I counted a bot only if its name or description said it renames files or changes a thumbnail or cover. That left 25. Six results didn't qualify, among them an audio trimmer, a PDF tool and an archive editor.</li>
+<li><strong>The first message:</strong> one <code>/start</code> in a private chat, then 15 seconds to answer. I didn't press buttons, join channels, pay or share my phone number.</li>
+<li><strong>The test:</strong> every bot that answered without a gate and asked for a file got my two files in the order its own welcome message asked for them (cover then video, or video then cover; FastThumbbot only said "forward your video", so it got the cover first, like the bots that keep a saved cover), at least 18 seconds apart, then 90 seconds to reply. A renamer got a small text file of mine. Still no taps.</li>
+<li><strong>Bots that only work through buttons</strong> (RenamioBot, Rename_song_bot): I wrote down in advance which of their own buttons I'd press, only ones that move the job forward and never payment, plan or channel buttons. Those runs are reported apart from the no-tap test.</li>
+<li><strong>What I checked:</strong> whether a video came back, whether it was the <em>same</em> file Telegram already had (the same document ID as the one I sent) or a fresh upload, whether the cover was mine, and whether anything was added that I didn't write: captions, buttons, links.</li>
+<li><strong>Guesses, written first:</strong> at least 30% of the bots that answered would ask me to join a channel before anything else; at least three would greet me with the same text word for word; at least half of the returned videos would be re-uploads; at least one would add an ad; and no more than one of the four test-takers would return nothing.</li>
+</ul>
+
+<h2>What 25 bots said to /start</h2>
+
+<p>14 answered within 15 seconds and 11 stayed silent. The silent ones were mostly renamers: 9 of the 14 bots that promise to rename files didn't answer at all, against 2 of the 11 thumbnail changers. Here is every bot that did.</p>
+
+<table>
+<thead><tr><th>Bot</th><th>Users</th><th>First thing it asked for</th></tr></thead>
+<tbody>
+<tr><td data-l="Bot">Pyrorenamebotbot_bot</td><td data-l="Users">2,372</td><td class="no" data-l="First thing it asked for">Join two channels</td></tr>
+<tr><td data-l="Bot">VideosThumb_hgbot</td><td data-l="Users">1,210</td><td class="yes" data-l="First thing it asked for">A photo, then a video</td></tr>
+<tr><td data-l="Bot">Rename_song_bot</td><td data-l="Users">259</td><td class="mid" data-l="First thing it asked for">Pick a language (Russian or English)</td></tr>
+<tr><td data-l="Bot">InstantThumbnailChangerProBot</td><td data-l="Users">97</td><td class="no" data-l="First thing it asked for">Join a channel, tap "I've Joined"</td></tr>
+<tr><td data-l="Bot">TheAutoRenameBot</td><td data-l="Users">&mdash;</td><td class="no" data-l="First thing it asked for">Join Pyrorenamebotbot_bot's two channels</td></tr>
+<tr><td data-l="Bot">DC_FileRename_Bot</td><td data-l="Users">&mdash;</td><td class="no" data-l="First thing it asked for">Join a channel</td></tr>
+<tr><td data-l="Bot">Thumbnail_ChangerBot</td><td data-l="Users">&mdash;</td><td class="no" data-l="First thing it asked for">Join a channel (no link given)</td></tr>
+<tr><td data-l="Bot">Thumbnail_changerROBOT</td><td data-l="Users">&mdash;</td><td class="no" data-l="First thing it asked for">Join, "otherwise you are in big shit"</td></tr>
+<tr><td data-l="Bot">FastThumbbot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="First thing it asked for">Forward a video ("even 4GB+")</td></tr>
+<tr><td data-l="Bot">SetThumbnailBot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="First thing it asked for">A video, then an image</td></tr>
+<tr><td data-l="Bot">Video_Cover_Changer_bot</td><td data-l="Users">&mdash;</td><td class="yes" data-l="First thing it asked for">A photo, then a video</td></tr>
+<tr><td data-l="Bot">RenamioBot</td><td data-l="Users">&mdash;</td><td class="mid" data-l="First thing it asked for">A menu (paid plans in Telegram Stars)</td></tr>
+<tr><td data-l="Bot">Thumbnail_changer_bot</td><td data-l="Users">&mdash;</td><td class="no" data-l="First thing it asked for">Not a thumbnail bot: a post builder</td></tr>
+<tr><td data-l="Bot">Thumbnail_change_bot</td><td data-l="Users">&mdash;</td><td class="no" data-l="First thing it asked for">Not a thumbnail bot: "You subscribed"</td></tr>
+</tbody>
+</table>
+
+<p>Six of the 14 wanted a channel join before anything else, which is 43% against my guess of at least 30%. Two of them, Pyrorenamebotbot_bot and TheAutoRenameBot, sent me to the same pair of channels, so they're probably run by the same people. My other guess missed: no two welcome texts matched word for word.</p>
+
+<p>Two bots with "Thumbnail" in their username have nothing to do with thumbnails. One is a copy of a post-building bot with a "Create your own bot" button. The other is a mailing list made with a bot builder, and replying /start subscribed me to it.</p>
+
+<h2>The test: four bots, two files each</h2>
+
+<p>Four bots answered without a gate and asked for files: FastThumbbot, SetThumbnailBot, Video_Cover_Changer_bot and VideosThumb_hgbot. Three of them turned out to have a gate after all. It just came after I'd sent the file.</p>
+
+<ul>
+<li><strong>Video_Cover_Changer_bot</strong> answered both my cover and my video with "🔒 Join Required. To use this bot, please join our channel first."</li>
+<li><strong>VideosThumb_hgbot</strong> (1,210 monthly users) did the same: "⚠️ Please join our channel to use this bot."</li>
+<li><strong>FastThumbbot</strong> accepted the cover ("✅ Thumbnail saved successfully!") and then, when the video arrived, said "🚫 You must join our channel to use this bot."</li>
+</ul>
+
+<p>A welcome message with no gate isn't a promise. By the time these bots asked, they already had the files.</p>
+
+<p><strong>SetThumbnailBot</strong> did the job within the same second my cover arrived. It said "Applying cover...", then "Sending video with your new cover...", and sent the video back. It wasn't a new upload. The document ID was the one Telegram gave my own video, with the same 2,943,409 bytes and the same file name, and no caption or buttons added. The cover was attached to the message: Telegram's API returned my magenta picture as the video's cover, while the file's own thumbnail was still the first frame of my clip. That's the new <code>cover</code> field at work: the bot never needed my video's bytes and didn't change the file.</p>
+
+<p>Whether anyone sees that cover is another matter. In Telegram Web the returned video autoplayed, so the next day I turned autoplay off (Settings, Power Saving Mode) and looked again. I'd guessed the cover would show once the video stood still. It didn't: just my clip's first frame and a play button. I didn't check Telegram's phone or desktop apps.</p>
+
+<figure><img src="telegram-thumbnail-bot-same-file-new-cover.jpg" alt="Telegram Web chat with SetThumbnailBot, autoplay off: my test clip, my magenta cover image, the bot's 'Applying cover' messages and the same clip sent back showing its first frame with a play button" width="896" height="880" loading="lazy"><figcaption>SetThumbnailBot sends back the same video with my cover attached to the message. Even with autoplay off, Telegram Web shows the clip's first frame instead of the cover (tested 7 and 8 December 2026).</figcaption></figure>
+
+<h2>Renaming a song: the right tag, different audio</h2>
+
+<p>Rename_song_bot (259 monthly users) is a music bot first. Its menu offers song search, playlists and a mini app as well as a track editor. Its first screen asked me to pick a language, and after that there was no gate. I chose English. The welcome came in English, but the editor itself answered in Russian.</p>
+
+<p>I made an eight-second test tone for it, an MP3 at 96 kbps with my own title and artist tags, and sent it. The editor read both tags correctly. Two taps (tags and cover, then title) got me a prompt for the new title. I typed <code>charliemorrison-song-1208</code> and it replied "Tag updated". The file only came back after one more tap, on its download button. I'd planned on three taps in all; it took four.</p>
+
+<p>The title was right and the artist was kept. Two other things changed:</p>
+
+<ul>
+<li><strong>The audio was re-encoded.</strong> My 96 kbps file came back at 192 kbps and twice the size: 96,973 bytes in, 195,103 out. Decoded to raw audio, it no longer matched my original bit for bit. Changing a tag doesn't require touching the sound at all, so this is a second round of lossy compression nobody asked for, and a higher bitrate can't restore what the first encode threw away.</li>
+<li><strong>The file name was gone.</strong> It came back as <code>1796763249_697239328b.mp3</code>, and the first part is the Unix time of my upload, to the second. Telegram's player shows the tags, so in the chat it looks fine. You only meet the number when you save the file.</li>
+</ul>
+
+<figure><img src="telegram-song-rename-bot-tag-editor.jpg" alt="Telegram Web chat with Rename_song_bot: the track editor in Russian showing artist Charlie Morrison and the new title charliemorrison-song-1208, then the returned 0:08 audio file at 191 KB" width="896" height="880" loading="lazy"><figcaption>Rename_song_bot after the title change. The editor answered in Russian although I'd picked English, and the file it sent back was 191 KB against my 95 KB original (tested 8 December 2026).</figcaption></figure>
+
+<h2>The score for all 25</h2>
+
+<ul>
+<li><strong>11 never answered.</strong> I checked again a day later and all 11 were still silent. Nine of them are renamers.</li>
+<li><strong>9 wanted me to join a channel.</strong> Six asked straight away; three asked only after I'd sent my files.</li>
+<li><strong>2 weren't renamers or thumbnail bots</strong> at all, despite "Thumbnail" in their usernames.</li>
+<li><strong>3 did the job:</strong> SetThumbnailBot (same file back, my cover attached, no copy needed), RenamioBot (renamed, re-uploaded, bytes unchanged) and Rename_song_bot (new title, re-encoded audio, file name lost). The last two needed taps.</li>
+</ul>
+
+<p>All my test guesses missed. The only video that came back was my own file, not a re-upload (the renamers did re-upload, but renaming leaves them no other way). No bot added an ad to what it sent back. Three of the four test-takers returned nothing, not at most one. And I'd expected Rename_song_bot to ask for a channel join; it didn't.</p>
+
+<h2>What they sent afterwards</h2>
+
+<p>About a day after the first <code>/start</code> I read every chat again, without sending anything. None of the 14 bots that answered had written to me since: no ads, no reminders, no broadcasts, not even the mailing-list bot that "subscribed" me. The advertising here is the channel gate. You join, the channel posts into your chat list from then on, and only then do you get the bot.</p>
+
+<h2>Which one I'd use</h2>
+
+<ul>
+<li><strong>A cover on a video in your channel:</strong> use Telegram's own Edit Cover in the video editor. No bot needed.</li>
+<li><strong>A cover on a video anywhere else:</strong> SetThumbnailBot was the one that worked. It never needed a copy of my video and sent back the same file. Check the result on the app your viewers use, though: Telegram Web didn't show the cover at all.</li>
+<li><strong>A new file name:</strong> rename the file on your phone or computer before you send it, since Telegram keeps the name you upload. If it's already sitting in a chat, RenamioBot renamed mine without changing a byte. But any renamer has to hold a copy of your file to do that, so don't give one anything private.</li>
+<li><strong>A song's title or artist:</strong> Rename_song_bot changed the tag but re-encoded the audio and dropped the file name. That's fine for a voice memo. For music you care about, a tag editor on your computer changes the tag without touching the sound.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<details><summary>How do I change a video's thumbnail in Telegram?</summary>
+<p>In a channel, open the video editor and use Edit Cover, which Telegram added in February 2025. In a private chat there's no built-in option, but a bot can resend your video with a cover attached. Of the four thumbnail bots I tested, SetThumbnailBot was the only one that did it without asking me to join a channel first.</p></details>
+
+<details><summary>Can I rename a file after sending it on Telegram?</summary>
+<p>Not inside Telegram. A bot can do it, but the Bot API has no way to rename a file it already has, so the bot downloads your file and uploads it again under the new name. RenamioBot did that for me and the bytes came back unchanged.</p></details>
+
+<details><summary>Are Telegram rename bots safe?</summary>
+<p>Every renamer holds a copy of your file while it works, because that's the only way to rename. Most of the ones I tried didn't work anyway: 9 of the 14 renamer bots never answered, and channel-join gates were the most common first reply among the bots that did.</p></details>
+
+<details><summary>Why doesn't my new video cover show?</summary>
+<p>A bot's cover is attached to the message, not baked into the video file. In my test Telegram Web showed the video's first frame instead of the cover, with autoplay on and with it off. I didn't test Telegram's phone or desktop apps.</p></details>
+
+<div class="cta-box">
+<h3>Looking for something to do with your Telegram chats?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=renamebots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-file-to-link-bots-2026/">Telegram File to Link Bots</a></li>
+<li><a href="/blog/telegram-video-note-bots-2026/">Telegram Video Note Bots</a></li>
+<li><a href="/blog/telegram-converter-bots-2026/">Telegram Converter Bots: 96 Messaged, 25 Did the Job</a></li>
+<li><a href="/blog/telegram-music-bots-2026/">Telegram Music Bots: I Asked 110 for One Song, 43 Sent It</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram URL Uploader Bots: 23 Tested, 1 Sent My File</title>
+<meta name="description" content="I sent one test link to 23 Telegram URL uploader bots. 12 never answered, 7 demanded a channel join, and one sent my file back byte for byte.">
+<meta name="keywords" content="telegram url uploader bot, url uploader telegram, upload file from url telegram, link to file telegram bot, telegram remote upload bot">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-url-uploader-bots-2026/">
+<meta property="og:title" content="Telegram URL Uploader Bots: 23 Tested, 1 Sent My File">
+<meta property="og:description" content="One test link, 23 URL uploader bots: 12 silent, 7 channel gates, and one bot that returned my exact file in 10 seconds.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-url-uploader-bots-2026/telegram-url-uploader-bot-returned-file.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram URL Uploader Bots: 23 Tested, 1 Sent My File", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://charliemorrison.dev/blog/telegram-url-uploader-bots-2026/telegram-url-uploader-bot-returned-file.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-url-uploader-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What's the file size limit for a Telegram URL uploader bot?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how the bot is run, not on Telegram's limit for you. A bot on Telegram's standard Bot API can upload files up to 50 MB, and when it asks Telegram to fetch a link for it, the cap is 20 MB (5 MB for photos). A bot that runs its own Local Bot API server can upload up to 2000 MB. Two of the 23 bots I found promise more than 50 MB in their descriptions: uploadbot says 500 MB and CA_Botz_URL_UploaderBot says 2 GB."}}, {"@type": "Question", "name": "Is it safe to give a URL uploader bot a private link?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it like handing the link to a stranger, because that's what it is. The bot reads the message you send, so whoever runs it has the full address, including any access token in it. And unless the file is small and of a type Telegram will fetch by itself, it also passes through the operator's server on its way to you. For a public video that hardly matters. For a signed cloud link, a private file share, or anything with a password in the URL, don't."}}, {"@type": "Question", "name": "What's the difference between a URL uploader and a file-to-link bot?", "acceptedAnswer": {"@type": "Answer", "text": "They run in opposite directions. A URL uploader takes a web link and sends you the file inside Telegram. A file-to-link bot takes a file you already have in Telegram and gives you a web link to it, usually so you can download it outside the app. Telegram's search mixes the two up: half of the 48 bots it showed me (24) ran the opposite way and turned a file into a link."}}, {"@type": "Question", "name": "Which Telegram URL uploader bot works?", "acceptedAnswer": {"@type": "Answer", "text": "In my test on 10 December 2026, uploadbot was the only one of 23 that sent my file back: the same bytes, as a playable video, in 10 seconds, without asking me to join a channel. Four others looked open at first but demanded a channel join as soon as I sent a link, and 12 never answered at all."}}, {"@type": "Question", "name": "Do URL uploader bots change the file?", "acceptedAnswer": {"@type": "Answer", "text": "The one that returned my test clip didn't touch its contents: the SHA-256 hash matched the original. It did change the file name slightly. uploadbot lets you set the name yourself by putting it after the link, separated by a pipe."}}, {"@type": "Question", "name": "Why does a URL uploader bot ask me to join a channel?", "acceptedAnswer": {"@type": "Answer", "text": "The join is the price of using the bot: once you're in, the channel posts into your chat list from then on. Seven of the 11 bots that answered me asked for it, and four of those asked only after I'd sent a link. I didn't join any of them, so I can't say whether joining is enough to get the file."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram URL Uploader Bots: 23 Tested, 1 Sent My File</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 10 December 2026 (tested 9–10 December 2026)</p>
+
+<p>A URL uploader bot promises a simple trade: you send it a link, it sends you the file inside Telegram, and you never have to download anything to your phone first. I found 23 of them in Telegram's search and gave every one that asked for a link the same test file. One sent it back. Seven wanted me to join a channel first, and twelve never answered at all.</p>
+
+<h2>What Telegram does for a bot, and where the limits are</h2>
+
+<p>A bot has three ways to send you a file, and Telegram's <a href="https://core.telegram.org/bots/api#sending-files" rel="noopener">Bot API documentation</a> gives each one its own limit. It can resend a file Telegram already has, by its ID, with no size limit at all. It can hand Telegram a web address and let Telegram fetch the file itself: up to 5 MB for photos and 20 MB for anything else. Or it can upload the file the ordinary way, up to 10 MB for photos and 50 MB for other files.</p>
+
+<p>The second route sounds like exactly what a URL uploader is for, but it's narrow. For files sent as documents, "sending by URL will currently only work for .PDF and .ZIP files". Anything bigger than 20 MB, or of the wrong type, the bot has to download onto its own machine and upload again.</p>
+
+<p>Two of the 23 bots I found promise more than that in their own descriptions: uploadbot says 500 MB, and CA_Botz_URL_UploaderBot says 2 GB. That's possible: Telegram lets a bot run its <a href="https://core.telegram.org/bots/api#using-a-local-bot-api-server" rel="noopener">own copy of the Bot API server</a>, which can "upload files up to 2000 MB". But it means the file you point the bot at passes through a server its operator runs. For a public video that rarely matters. For anything behind a private link, it does.</p>
+
+<p>This is the mirror image of <a href="/blog/telegram-file-to-link-bots-2026/">file-to-link bots</a>, which take a file from Telegram and give you a web link. Uploaders take a link and give you the file.</p>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules and my guesses down before I sent anything.</p>
+
+<ul>
+<li><strong>Where the bots came from:</strong> Telegram's global search for "url uploader", "url upload", "url uploader bot", "upload url", "link to file", "url to file", "direct link uploader", and the Russian and Ukrainian for "link downloader". I counted a bot only if its name or description said it takes a link and sends the file back into Telegram. That left 21, plus two I already had in my chats from my file-to-link test: 23 in all. Half of what search showed me ran the opposite way, turning a Telegram file into a link.</li>
+<li><strong>The first message:</strong> one <code>/start</code> in a private chat, then 15 seconds to answer. No buttons, no channel joins, no payments.</li>
+<li><strong>The test:</strong> every bot that answered without a gate and asked for a link got the same one: a 12-second test clip of mine, 2.9 MB, hosted on this site, so I knew its exact bytes. Then 120 seconds to send something back.</li>
+<li><strong>What I checked:</strong> whether a file came back, whether its bytes matched mine (SHA-256), whether the name changed, whether it came as a video or a document, and whether anything was added that I didn't write.</li>
+<li><strong>Guesses, written first:</strong> at least 30% of the bots that answered would ask me to join a channel first; at least half of the files that came back would be byte-for-byte mine; at least one would come back renamed or with an ad attached; and at least 8 of the 23 wouldn't answer at all.</li>
+</ul>
+
+<h2>What happened when I sent /start</h2>
+
+<p>Eleven of the 23 answered within 15 seconds. Twelve said nothing. None of the usernames had been deleted.</p>
+
+<ul>
+<li><strong>Six asked for a link right away, with no conditions.</strong> uploadbot (about 15,000 monthly users) wants "any direct download url or magnet link". URL Uploader X answers under two usernames, urluploadxbot and urluploadxprobot, with the same text word for word. UrlUploaderNewBot and urluploader_cbot share one welcome template too ("a bot for video, audio, subtitle and file processing"), so they look like the same code. The sixth, Link_to_file_bot, is a shell built on Manybot, and its whole welcome is "It change link to file".</li>
+<li><strong>Three wanted me to join a channel first.</strong> UrlProUploaderBot and url2filerobot sent the same line: "Please join the Updates Channel to use this bot!" CA_Botz_URL_UploaderBot (the one that promises 2 GB) formatted its demand like a block of code headed "SUBSCRIPTION SECURITY GATE", with the status "Locked 🔒". The channel it wants me in is a movie channel.</li>
+<li><strong>One had moved.</strong> url_uploadbot replied only "Please move on new bot - @urluploadxbot", a bot that was already on my list.</li>
+<li><strong>One contradicts itself.</strong> CloudMirrorDirectBot's profile promises to move "remote web files &amp; URLs directly to Telegram Cloud at 100+ MB/s" with "unlimited file sizes". Its welcome describes the opposite job: it takes files <em>from</em> Telegram and puts them in your Google Drive, OneDrive or Dropbox, once you connect a cloud account. Right under the welcome came an ad I didn't ask for, for a celebrity voice-cloning bot.</li>
+</ul>
+
+<p>My channel guess missed, though only just: 3 of the 11 that answered is 27%, under the 30% I'd written down. <a href="/blog/telegram-rename-thumbnail-bots-2026/">Rename bots</a> were worse: 6 of the 14 that answered asked for a channel straight away. The silence guess held: 12 of 23 is more than the 8 I expected. A day later I read all 12 silent chats again. None of them had written back.</p>
+
+<figure><img src="telegram-url-uploader-bot-channel-gate.jpg" alt="Telegram Web chat with All-in-One URL Uploader (CA_Botz_URL_UploaderBot): the reply to /start is a Python-formatted block headed SUBSCRIPTION SECURITY GATE with Access_Status Locked and a demand to join @movieshouseworld" width="710" height="637" loading="lazy"><figcaption>CA_Botz_URL_UploaderBot's answer to /start: a channel demand dressed up as code. The channel it wants you in is a movie channel (tested 9 December 2026).</figcaption></figure>
+
+<h2>The test: six bots, one link each</h2>
+
+<p>Six bots had asked for a link without any conditions, so each got the same message: the web address of my test clip and nothing else. Then I gave each one two minutes.</p>
+
+<table>
+<thead><tr><th>Bot</th><th>What it did with my link</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td data-l="Bot">uploadbot</td><td data-l="What it did with my link">Sent the clip back as a playable video, 10 seconds later</td><td class="yes" data-l="Result">File back, same bytes</td></tr>
+<tr><td data-l="Bot">urluploadxbot</td><td data-l="What it did with my link">"You need to join @BotXUpdates in order to use this bot"</td><td class="no" data-l="Result">Channel gate</td></tr>
+<tr><td data-l="Bot">urluploadxprobot</td><td data-l="What it did with my link">The same demand, word for word</td><td class="no" data-l="Result">Channel gate</td></tr>
+<tr><td data-l="Bot">UrlUploaderNewBot</td><td data-l="What it did with my link">"Please join @TheNiceBots channel"</td><td class="no" data-l="Result">Channel gate</td></tr>
+<tr><td data-l="Bot">urluploader_cbot</td><td data-l="What it did with my link">The same demand, word for word</td><td class="no" data-l="Result">Channel gate</td></tr>
+<tr><td data-l="Bot">Link_to_file_bot</td><td data-l="What it did with my link">Repeated its welcome, "It change link to file", and nothing else</td><td class="no" data-l="Result">No file</td></tr>
+</tbody>
+</table>
+
+<p>So four of the bots that looked open at <code>/start</code> were gated after all. They just asked later, once I'd handed over the link. Counting both moments, 7 of the 11 bots that answered me wanted a channel join before doing anything. And those four come from two operators: both URL Uploader X usernames send you to the same updates channel, and so do UrlUploaderNewBot and urluploader_cbot.</p>
+
+<figure><img src="telegram-url-uploader-bot-gate-on-link.jpg" alt="Telegram Web chat with URL Uploader X: its welcome says to send any direct download link, then my test link gets the reply You need to join @BotXUpdates in order to use this bot, with a Join Bot X Channel button" width="710" height="715" loading="lazy"><figcaption>URL Uploader X welcomes you with no conditions, then asks for a channel join the moment you send a link (tested 10 December 2026).</figcaption></figure>
+
+<h2>The one file that came back</h2>
+
+<p>uploadbot (about 15,000 monthly users) quoted my link, replied "file charliemorrison_url_test_1210.mp4 size 2.81MB downloaded now uploading to telegram", and ten seconds after my message the clip arrived. It came as an ordinary playable video, not as a document: 12 seconds, 1280&times;720, with no caption, no buttons and no ad.</p>
+
+<p>I downloaded what it sent and hashed it. The SHA-256 matched my original exactly, all 2,943,409 bytes, so nothing was re-encoded and nothing was stamped on it. The only change was the name. My file is <code>charliemorrison-url-test-1210.mp4</code>, and it came back as <code>charliemorrison_url_test_1210.mp4</code>, with the hyphens replaced by underscores. The bot's profile half-warns you ("Sometimes filename may be wrong") and lets you set the name yourself by adding it after the link with a pipe. I didn't try that, because my rules allowed one message per bot.</p>
+
+<p>Its status line also says how it works. By its own account the bot downloaded my file and then uploaded it to Telegram, which is the route described in the limits section above. That's what makes the 500 MB in its profile possible, and it's also why your link passes through a server the operator runs.</p>
+
+<figure><img src="telegram-url-uploader-bot-returned-file.jpg" alt="Telegram Web chat with URL Uploader (uploadbot): my test link, the reply file charliemorrison_url_test_1210.mp4 size 2.81MB downloaded now uploading to telegram, and the 12-second test clip sent back as a playable video" width="710" height="532" loading="lazy"><figcaption>uploadbot sent my clip back in 10 seconds with identical bytes. Only the file name changed (tested 10 December 2026).</figcaption></figure>
+
+<h2>The score for all 23</h2>
+
+<ul>
+<li><strong>12 never answered</strong>, not even a day later.</li>
+<li><strong>7 wanted me to join a channel.</strong> Three asked at <code>/start</code>, four only after I'd sent a link.</li>
+<li><strong>1 had moved</strong> to a bot that also wants a channel join.</li>
+<li><strong>1 does the opposite job</strong>, Telegram to your cloud drive, despite "URL Uploader" in its name.</li>
+<li><strong>1 answered but did nothing</strong> with the link.</li>
+<li><strong>1 did the job:</strong> uploadbot, same bytes, slightly different file name.</li>
+</ul>
+
+<p>Both of my file guesses held, but on a sample of one: the only file that came back was byte-for-byte mine, and it did come back renamed. The channel guess missed at <code>/start</code> (27% against my 30%), but that number only counted the first reply. Once I'd sent a link, 7 of the 11 bots that answered had asked for a channel. <a href="/blog/telegram-rename-thumbnail-bots-2026/">Rename bots</a> did the same thing: three of the ones that seemed open asked for a channel only after I'd sent my files.</p>
+
+<p>One caveat on all of this: I tested a single 2.9 MB clip. I can't tell you how uploadbot handles the 500 MB it advertises, or whether the gated bots work once you join, because I didn't join.</p>
+
+<h2>Which one I'd use</h2>
+
+<ul>
+<li><strong>A public file you want inside Telegram:</strong> uploadbot is the one that worked for me. It sent back the exact bytes and didn't ask me to join anything. If the file name matters, add <code>| name.ext</code> after the link.</li>
+<li><strong>A link you're not meant to share</strong> (a signed cloud link, a private file share, anything with a token in it): don't send it to any of these bots. Download the file and send it to yourself in Saved Messages. It takes a minute longer, and nobody else ever sees the link.</li>
+<li><strong>The reverse, a Telegram file you want as a link:</strong> that's a <a href="/blog/telegram-file-to-link-bots-2026/">file-to-link bot</a>, a different shelf with its own problems.</li>
+</ul>
+
+<h2>FAQ</h2>
+<details><summary>What's the file size limit for a Telegram URL uploader bot?</summary>
+<p>It depends on how the bot is run, not on Telegram's limit for you. A bot on Telegram's standard Bot API can upload files up to 50 MB, and when it asks Telegram to fetch a link for it, the cap is 20 MB (5 MB for photos). A bot that runs its own Local Bot API server can upload up to 2000 MB. Two of the 23 bots I found promise more than 50 MB in their descriptions: uploadbot says 500 MB and CA_Botz_URL_UploaderBot says 2 GB.</p></details>
+
+<details><summary>Is it safe to give a URL uploader bot a private link?</summary>
+<p>Treat it like handing the link to a stranger, because that's what it is. The bot reads the message you send, so whoever runs it has the full address, including any access token in it. And unless the file is small and of a type Telegram will fetch by itself, it also passes through the operator's server on its way to you. For a public video that hardly matters. For a signed cloud link, a private file share, or anything with a password in the URL, don't.</p></details>
+
+<details><summary>What's the difference between a URL uploader and a file-to-link bot?</summary>
+<p>They run in opposite directions. A URL uploader takes a web link and sends you the file inside Telegram. A <a href="/blog/telegram-file-to-link-bots-2026/">file-to-link bot</a> takes a file you already have in Telegram and gives you a web link to it, usually so you can download it outside the app. Telegram's search mixes the two up: half of the 48 bots it showed me (24) ran the opposite way and turned a file into a link.</p></details>
+
+<details><summary>Which Telegram URL uploader bot works?</summary>
+<p>In my test on 10 December 2026, uploadbot was the only one of 23 that sent my file back: the same bytes, as a playable video, in 10 seconds, without asking me to join a channel. Four others looked open at first but demanded a channel join as soon as I sent a link, and 12 never answered at all.</p></details>
+
+<details><summary>Do URL uploader bots change the file?</summary>
+<p>The one that returned my test clip didn't touch its contents: the SHA-256 hash matched the original. It did change the file name slightly. uploadbot lets you set the name yourself by putting it after the link, separated by a pipe.</p></details>
+
+<details><summary>Why does a URL uploader bot ask me to join a channel?</summary>
+<p>The join is the price of using the bot: once you're in, the channel posts into your chat list from then on. Seven of the 11 bots that answered me asked for it, and four of those asked only after I'd sent a link. I didn't join any of them, so I can't say whether joining is enough to get the file.</p></details>
+
+<div class="cta-box">
+<h3>Looking for something to do with your Telegram chats?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=uploaderbots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-file-to-link-bots-2026/">Telegram File to Link Bots: 49 Tested, 2 Gave Me the File</a></li>
+<li><a href="/blog/telegram-rename-thumbnail-bots-2026/">Telegram Rename and Thumbnail Bots: 25 Tested, 3 Worked</a></li>
+<li><a href="/blog/telegram-download-bots-tested-2026/">6 Telegram Download Bots Tested: Only 2 Sent a File</a></li>
+<li><a href="/blog/telegram-video-note-bots-2026/">Telegram Video Note Bots: 23 Tested, 11 Made a Real Circle</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+</footer>
+</body>
+</html>

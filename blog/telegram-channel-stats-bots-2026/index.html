@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram Channel Stats Bots: 26 Tested, 2 Got It Right</title>
+<meta name="description" content="I checked 26 Telegram channel stats bots against Telegram&#x27;s own numbers. 19 never answered, two looked up any channel, and both got the count right.">
+<meta name="keywords" content="telegram channel stats bot, telegram channel analytics bot, tgstat bot, telegram subscriber count bot, telegram channel statistics">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-channel-stats-bots-2026/">
+<meta property="og:title" content="Telegram Channel Stats Bots: 26 Tested, 2 Got It Right">
+<meta property="og:description" content="26 channel stats bots on Telegram: 19 silent, two that read any public channel&#x27;s subscribers exactly, and two that only work as your channel&#x27;s admin.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-channel-stats-bots-2026/telegram-tgstat-bot-durov-channel-card.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram Channel Stats Bots: 26 Tested, 2 Got It Right", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": "https://charliemorrison.dev/blog/telegram-channel-stats-bots-2026/telegram-tgstat-bot-durov-channel-card.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-channel-stats-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Telegram channel stats bot is accurate?", "acceptedAnswer": {"@type": "Answer", "text": "In my test on 13 December 2026 both bots that look up public channels were: TGStat Bot was within 12 subscribers of Telegram's own count on a 9.7-million channel and exact on two others, and Channel Analytics (@stats_onbot) matched Telegram exactly on all three. Of the 26 bots I found, 19 never answered."}}, {"@type": "Question", "name": "Does a channel stats bot need admin rights?", "acceptedAnswer": {"@type": "Answer", "text": "Not for a public channel's subscriber count, views or reactions: the Bot API returns the member count of any public channel by its @username. Admin rights are only needed for things like a list of who joined and left, or Telegram's own detailed statistics."}}, {"@type": "Question", "name": "Can a bot see who subscribed to my channel?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you make it an admin. An admin bot can ask Telegram for an update each time someone joins or leaves, and one bot I found offers a per-user \"dossier\" and a watch list built from exactly that. Without admin rights a bot sees only the totals."}}, {"@type": "Question", "name": "How do I know what rights an analytics bot wants?", "acceptedAnswer": {"@type": "Answer", "text": "Look at its \"add to channel\" link before you tap. Telegram's format is t.me/botname?startchannel&admin= followed by the rights it asks for. TGStat's admin bot asks for invite_users only."}}, {"@type": "Question", "name": "Why does a stats bot show fewer reactions than Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "Some bots don't count paid Star reactions. Channel Analytics reported 33,746 reactions on a post of Pavel Durov's; Telegram showed 42,291, and the missing 8,545 were exactly the paid ones."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram Channel Stats Bots: 26 Tested, 2 Got It Right</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 14 December 2026 (tested 13&ndash;14 December 2026)</p>
+
+<p>A channel stats bot promises the numbers behind a Telegram channel: how many subscribers it has, whether it's growing, how many of them actually read the posts. I found 26 of them in Telegram's own search, sent each a <code>/start</code>, and checked every number I got back against what Telegram itself reported in the same minute, for three public channels from 86,000 to 9.7 million subscribers.</p>
+
+<p>Nineteen of the 26 never answered. Only two would look up a channel I don't own, and both got the subscriber count right, one of them to the last digit. The rest wanted to be made an administrator of my channel, wanted me to spread the bot to a friend to prove I'm human, or were closed. One of the admin-only bots advertises a "dossier" on individual subscribers.</p>
+
+<h2>What a bot can see without being an admin</h2>
+
+<p>More than most people expect. The Telegram Bot API's <a href="https://core.telegram.org/bots/api#getchatmembercount" rel="noopener">getChatMemberCount</a> takes "username of the target supergroup or channel in the format @username" and returns the number of members. The bot doesn't have to be a member, let alone an admin. I checked with a bot of my own that has never been in any of these channels: on 12 December it got 9,731,456 for <code>@durov</code>, and the Telegram app's own count 16 seconds later was 9,731,452. The views and reactions on public posts are public too. Any bot can read them.</p>
+
+<p>Being an admin unlocks two other things. First, joins and leaves: the Bot API sends a bot a <code>chat_member</code> update when someone's status changes, but "the bot must be an administrator in the chat" and has to ask for those updates explicitly. That's how a bot can list who subscribed today and who left. Second, Telegram's own detailed statistics. The <a href="https://core.telegram.org/api/stats" rel="noopener">API documentation</a> says admins of "channels of a certain size" can request them, and that "the exact limit is a server-side config", so I won't quote a number.</p>
+
+<p>So a bot that asks to be your admin before showing a subscriber count is asking for more than that count needs.</p>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules and my guesses down before sending anything.</p>
+
+<ul>
+<li><strong>Where the bots came from:</strong> Telegram's global search for ten queries such as "channel stats", "channel analytics", "tgstat" and "subscribers count", plus the same in Russian and Ukrainian. That gave 45 distinct bots. A bot counted if its description, or its name on its own, said it shows a channel's statistics: 26 in all, 4 by description and 22 by name. Among those I left out: bots built for one specific channel or brand (6), Google Analytics and gift-market trackers, a crypto pool scanner, TGStat's support desk, two bots that describe themselves as admin-only, and one whose name imitates TGStat in lookalike letters.</li>
+<li><strong>The first message:</strong> one <code>/start</code> in a private chat, then 15 seconds to answer. No buttons, no channel joins, no payments, and no bot added to anything.</li>
+<li><strong>The test:</strong> every bot that offered to look up a channel I don't own got three public channels: <code>@durov</code> (Pavel Durov, about 9.7 million subscribers), <code>@BotNews</code> (Telegram's own bot news, about 158,000) and <code>@tginfo</code> (a Russian-language Telegram news channel, about 86,000). Right before and right after, I read each channel's subscriber count and the views and reactions on its latest post straight from Telegram's API.</li>
+<li><strong>Guesses, written first:</strong> 12 or more of the 26 would stay silent; among those that answered, admin-only bots would be at least as common as public lookups; at least one admin link would ask for rights a stats bot doesn't need; at least one bot would offer to sell subscribers or views in its first message; the TGStat bot would get all three counts within 1%; at least one of the lookup bots would put a gate (login, premium, limit) in front of the full answer.</li>
+</ul>
+
+<h2>What happened when I sent /start</h2>
+
+<p>Seven bots answered within 15 seconds and nineteen didn't. Name-only bots were the dead weight again: 18 of the 22 never said a word, against 1 of the 4 that described what they do. A day later none of the nineteen had answered, and none of the seven that did had sent me anything since.</p>
+
+<p>Of the seven that answered:</p>
+
+<ul>
+<li><strong>Two offered a public lookup.</strong> TGStat Bot (68,767 monthly users) asked for a language first, then: "To get stats for a channel or a group send a link on it to the bot." Channel Analytics (<code>@stats_onbot</code>) asked for "a forwarded channel post or a Telegram post link".</li>
+<li><strong>Two wanted to be an admin of my channel.</strong> Telegram Analytics Bot (<code>@tg_analytics_bot</code>, 284,770 users, run by TGStat): "To enable extended analytics, the bot must be added to your channel/group as an administrator." And a bot named Telegram-channel-stats-bot (<code>@Dan_chat_bot</code>), whose menu lists joins and leaves for today, churn, "returning" subscribers, <code>/user_info [id]</code> labelled "Досье" (dossier) and <code>/watch &lt;id&gt;</code> under "Слежка" (surveillance).</li>
+<li><strong>One wanted me to share it.</strong> TGANALITBot: "To make sure you're not a robot, press the button below". The only button under it is labelled "SHARE CONTACT", but it isn't a phone-number request. It's an <a href="https://core.telegram.org/bots/api#inlinekeyboardbutton" rel="noopener">inline query button</a>, which per the Bot API will "prompt the user to select one of their chats, open that chat and insert the bot's username". The robot check is an invitation to advertise the bot to a friend. I didn't press it.</li>
+<li><strong>One sent me elsewhere:</strong> ChannelStatsBot says it "has no public commands. Please use @controllerbot for collecting stats."</li>
+<li><strong>One was closed:</strong> "Доступ обмежено", Ukrainian for "access restricted".</li>
+</ul>
+
+<p>Nobody tried to sell me subscribers. That guess was wrong, and so was the one about gates, as it turned out.</p>
+
+<h2>The test: two bots, three channels</h2>
+
+<p>Both answered every lookup within four seconds. Here are their subscriber counts next to Telegram's own, read at 21:02 UTC on 13 December.</p>
+
+<table>
+<thead><tr><th>Channel</th><th>Telegram</th><th>TGStat Bot</th><th>Channel Analytics</th></tr></thead>
+<tbody>
+<tr><td data-l="Channel">@durov</td><td data-l="Telegram">9,725,098</td><td data-l="TGStat Bot">9,725,110</td><td data-l="Channel Analytics">9,725,098</td></tr>
+<tr><td data-l="Channel">@BotNews</td><td data-l="Telegram">157,845</td><td data-l="TGStat Bot">157,845</td><td data-l="Channel Analytics">157,845</td></tr>
+<tr><td data-l="Channel">@tginfo</td><td data-l="Telegram">86,110</td><td data-l="TGStat Bot">86,110</td><td data-l="Channel Analytics">86,110</td></tr>
+</tbody>
+</table>
+
+<p>TGStat was 12 out on Durov's channel, 0.0001%, and exact on the other two. Channel Analytics matched Telegram to the subscriber on all three. Two minutes later Durov's channel was down another 21, so TGStat's extra 12 is a reading a couple of minutes old. Both bots work from live data, not yesterday's.</p>
+
+<h3>TGStat Bot: a card with history</h3>
+
+<p>TGStat answers each username with a picture: subscribers, the change today, this week and this month, average reach per post, engagement rate, a "citation index" built from mentions in other channels, the average reach of ad posts after 12, 24 and 48 hours, and the channel's country, language and age. For <code>@tginfo</code> it added "advanced analytics is available", which means that channel's admins have connected TGStat's admin bot.</p>
+
+<figure><img src="telegram-tgstat-bot-durov-channel-card.jpg" alt="Telegram Web chat with TGStat Bot: after choosing English and sending @durov, the bot replies with a statistics card for Pavel Durov showing 9 725 110 subscribers, minus 53 241 for the week and minus 271 801 for the month, average reach 2 207 285, citation index 11 585 and average ad reach 794 643" width="710" height="669" loading="lazy"><figcaption>TGStat Bot's card for @durov, four seconds after I sent the username. The subscriber count was 12 above Telegram's own (tested 13 December 2026).</figcaption></figure>
+
+<p>The card is stamped "14.12.2026 00:02:33", though it was 21:02 UTC on the 13th. That's Moscow time. Watch for it if you compare dates across time zones.</p>
+
+<p>I can't check TGStat's history, but I could check its direction. The card says Durov's channel lost 53,241 subscribers in a week, about 7,600 a day. My own two readings, 23 hours apart, showed it 6,362 lower. Same direction, same scale. For <code>@BotNews</code> and <code>@tginfo</code> TGStat showed growth, and so did my two readings.</p>
+
+<h3>Channel Analytics: exact numbers per post, with two blind spots</h3>
+
+<p>Channel Analytics works on a single post. Send it a post link and within a second it replies with the channel's subscriber count, the post's views, forwards and reactions, an engagement rate, and a verdict like "Strong engagement" or "Super reach". Every count matched Telegram's own, and its ER is plain arithmetic: views divided by subscribers. Durov's post had 909,722 views and 9,725,098 subscribers: 9.35%, as the bot said.</p>
+
+<figure><img src="telegram-channel-analytics-bot-post-stats.jpg" alt="Telegram Web chat with Channel Analytics: for a link to a post in @durov the bot replies Post Statistics, Subscribers 9 725 098, Views 909 722, ER 9.35%, Forwards 7 643, Reactions 33 746, Other 100%, Strong engagement; for a @BotNews post it replies Subscribers 157 845, Views 64 705, ER 40.99%, Super reach" width="710" height="744" loading="lazy"><figcaption>Channel Analytics read my post links within a second. Every count matched Telegram, except reactions on Durov's post (tested 13 December 2026).</figcaption></figure>
+
+<p>The reaction count is where it slips. It reported 33,746 reactions on Durov's post. Telegram had 42,291. The difference, 8,545, is exactly the number of paid Star reactions on that post. The bot counted only the free ones, so on any channel where readers pay to react, it understates engagement.</p>
+
+<p>Its "audience sentiment" is the other blind spot. On Durov's and BotNews posts, where the reactions are custom emoji, it gave up: "Other 100%". On <code>@tginfo</code> it reported "Laughter 15%". That 15% is the post's 89 clown reactions, which on Telegram usually mean mockery, not a joke landing.</p>
+
+<h2>The admin bots: read the link before you tap</h2>
+
+<p>I didn't add any bot to a channel. The account I test from can't create one, and I wouldn't give admin rights to a bot just to review it. But you don't have to tap to see what a bot asks for. Telegram's <a href="https://core.telegram.org/api/links" rel="noopener">link format</a> for adding a bot to a channel is <code>t.me/&lt;bot&gt;?startchannel&amp;admin=&lt;permissions&gt;</code>, and the permissions it wants are spelled out after <code>admin=</code>.</p>
+
+<figure><img src="telegram-tgstat-analytics-bot-admin-ask.jpg" alt="Telegram Web chat with Telegram Analytics Bot: Hi, this is the TGStat bot. To enable extended analytics, the bot must be added to your channel or group as an administrator, with buttons Log in to the website, Add bot to channel and Add bot to group" width="480" height="592" loading="lazy"><figcaption>TGStat's admin bot. Its "Add bot to channel" link asks for one right only: inviting users (tested 13 December 2026).</figcaption></figure>
+
+<p>TGStat's "Add bot to channel" button points to <code>?startchannel&amp;admin=invite_users</code>. That's one right, the narrowest on the list. It can't post, edit, delete or ban, and it can't add other admins. I had guessed at least one bot would ask for more than stats need, and by the letter of my guess this counts, since I'd named <code>invite_users</code>. In fairness, though, it's the smallest ask a bot can make.</p>
+
+<p>The bot with the "dossier" sent no add-link in its first reply, so I can't say what rights it wants. What its menu promises is clear enough: a record per user ID and a watch list. As an admin it would get a <code>chat_member</code> update every time someone joins or leaves, which is all it needs to keep that record. If you run a channel, that's your subscribers' data you'd be handing over.</p>
+
+<h2>The score for all 26</h2>
+
+<p>Two did a public lookup, and both got the subscriber counts right. Two wanted admin rights, one wanted to be shared before it would talk, one redirected, one was closed, and 19 stayed silent.</p>
+
+<p>Three of my six guesses held. Most bots were silent, admin-only bots were as common as public lookups among those that answered (two each), and TGStat was within 1% (well within: off by 12 on 9.7 million). The admin-rights guess held only by the letter. Nobody tried to sell me subscribers, and neither lookup bot put a gate in front of its answer.</p>
+
+<h2>Which one I'd use</h2>
+
+<ul>
+<li><strong>A quick look at someone else's channel:</strong> TGStat Bot. Send the username and you get an accurate subscriber count, the trend for the week and month, and how often other channels mention it, free and without logging in.</li>
+<li><strong>How one post did:</strong> Channel Analytics. Its counts are exact. Add paid Star reactions back in yourself, and ignore the sentiment line.</li>
+<li><strong>Your own channel:</strong> start with Telegram's built-in statistics if your channel qualifies. If you add an analytics bot as admin, read <code>admin=</code> in its link first and give it nothing beyond that.</li>
+<li><strong>A bot whose "robot check" is a share button:</strong> close the chat. Telegram already knows you're a person. The only thing that button proves is that you'll advertise the bot.</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<details><summary>Which Telegram channel stats bot is accurate?</summary>
+<p>In my test on 13 December 2026 both bots that look up public channels were: TGStat Bot was within 12 subscribers of Telegram's own count on a 9.7-million channel and exact on two others, and Channel Analytics (@stats_onbot) matched Telegram exactly on all three. Of the 26 bots I found, 19 never answered.</p></details>
+
+<details><summary>Does a channel stats bot need admin rights?</summary>
+<p>Not for a public channel's subscriber count, views or reactions: the Bot API returns the member count of any public channel by its @username. Admin rights are only needed for things like a list of who joined and left, or Telegram's own detailed statistics.</p></details>
+
+<details><summary>Can a bot see who subscribed to my channel?</summary>
+<p>Only if you make it an admin. An admin bot can ask Telegram for an update each time someone joins or leaves, and one bot I found offers a per-user "dossier" and a watch list built from exactly that. Without admin rights a bot sees only the totals.</p></details>
+
+<details><summary>How do I know what rights an analytics bot wants?</summary>
+<p>Look at its "add to channel" link before you tap. Telegram's format is t.me/botname?startchannel&amp;admin= followed by the rights it asks for. TGStat's admin bot asks for invite_users only.</p></details>
+
+<details><summary>Why does a stats bot show fewer reactions than Telegram?</summary>
+<p>Some bots don't count paid Star reactions. Channel Analytics reported 33,746 reactions on a post of Pavel Durov's; Telegram showed 42,291, and the missing 8,545 were exactly the paid ones.</p></details>
+
+<div class="cta-box">
+<h3>Looking for something to do with your Telegram chats?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=chanstatsbots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-who-viewed-my-profile-bots-2026/">Who Viewed My Telegram Profile? I Tested 32 Bots</a></li>
+<li><a href="/blog/telegram-id-account-age-bots-2026/">Telegram ID and Account Age Bots: I Tested 31</a></li>
+<li><a href="/blog/telegram-group-finder-bots-2026/">Telegram Group Finder Bots: 36 Tested, 21 Never Replied</a></li>
+<li><a href="/blog/telegram-reverse-image-search-bots-2026/">Telegram Reverse Image Search Bots: 34 Tested, 2 Found It</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+</footer>
+</body>
+</html>

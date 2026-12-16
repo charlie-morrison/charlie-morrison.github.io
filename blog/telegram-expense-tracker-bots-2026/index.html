@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram Expense Tracker Bots: 8 Tested, 2 Added Up Right</title>
+<meta name="description" content="I typed the same three purchases into 8 Telegram expense tracker bots. Two got the total to the cent, three rounded it, and one saved only one of the three.">
+<meta name="keywords" content="telegram expense tracker bot, telegram budget bot, telegram money tracker bot, expense tracker telegram, telegram finance bot">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-expense-tracker-bots-2026/">
+<meta property="og:title" content="Telegram Expense Tracker Bots: 8 Tested, 2 Added Up Right">
+<meta property="og:description" content="Same three purchases, 8 Telegram expense bots: 2 exact totals, 3 rounded, 1 lost two to its Confirm button, 1 split my evening at Moscow midnight.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-expense-tracker-bots-2026/telegram-expense-bot-cointry-stats-total.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram Expense Tracker Bots: 8 Tested, 2 Added Up Right", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://charliemorrison.dev/blog/telegram-expense-tracker-bots-2026/telegram-expense-bot-cointry-stats-total.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-expense-tracker-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it safe to put my spending into a Telegram expense bot?", "acceptedAnswer": {"@type": "Answer", "text": "The bot is run by whoever built it, not by Telegram. Unless that developer has published a policy of their own, Telegram's Standard Bot Privacy Policy applies by default. It says the bot \"only requests, collects, processes and stores data that is necessary for its designated features\", that the developer \"will never share user data with third parties\" unless you allow it or the law requires it, and that you can ask for a copy of your data or for its deletion, with an answer due within 30 days. Those are promises the developer makes to you; the policy says itself that it covers only the relationship between the developer and the user. In my set, one bot's app was running on a home router's address, so think of what you type as data kept on someone else's computer."}}, {"@type": "Question", "name": "Do I need Google Sheets to track expenses in Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "No. Five of the 17 bots that answered me took a purchase straight away in the chat and kept the record themselves. One, expense_tracker_ua_bot, can't start until you create a Google Sheet, share it with the bot's service account as an editor and send it the link. That is the bot to pick if you want the data in a spreadsheet you own, and the wrong one if you want to log a coffee in ten seconds."}}, {"@type": "Question", "name": "Why does my Telegram expense bot put purchases on the wrong day?", "acceptedAnswer": {"@type": "Answer", "text": "Because it uses its own clock, not yours. In my test two bots started a new day at midnight Moscow time, which is 23:00 in Kyiv, so a purchase typed at 23:01 landed on tomorrow. Another stamped everything in Dhaka time. Only one of the ten bots I tested asked for my time zone. If yours has a time zone setting, set it before your first purchase; if it doesn't, log late-evening spending before midnight in the bot's time zone, or check the date on each entry."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram Expense Tracker Bots: 8 Tested, 2 Added Up Right</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 16 December 2026 (tested 15–16 December 2026)</p>
+
+<p>I typed the same three purchases into eight Telegram expense tracker bots and asked each for its total. Only two got 53.70 to the cent. Three rounded it to 54, two lost part of my evening (one to Moscow's midnight, one to its own confirm button) and one refused to read "coffee 4.50" at all. Before that, I sent <code>/start</code> to 21 of them to see what each asks for first. Here is what happened, with the bot names, so you can skip the ones that would waste your time.</p>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules and my guesses down before sending anything.</p>
+
+<ul>
+<li><strong>Where the bots came from:</strong> Telegram's global search for ten queries: "expense tracker", "expenses", "budget tracker", "budget bot", "money tracker", "finance tracker" and "spending tracker", plus two in Russian and one in Ukrainian. That gave 85 distinct bots. A bot counted if its description, or its name on its own, said you send it what you spent and it keeps the record: 56 in all, 16 by description and 40 by name. I left out 16. Ten of those were built for one person, couple, family, company or community. The other six were two crypto wallet or exchange-rate bots, a bill-splitter for groups, a visa agency and two that had nothing to do with tracking money. Thirteen more were too vague to call either way.</li>
+<li><strong>Five more from the web:</strong> the pages that recommend Telegram expense bots (product listings and app stores, mostly) named bots that Telegram's own search never returned. I added the five I could find and kept them as a separate group. One more handle from a GitHub README turned out to be a private test copy that says it isn't for public use, so I left it alone.</li>
+<li><strong>The first message:</strong> one <code>/start</code> in a private chat, then 15 seconds to answer. No buttons, no channel joins, no Google or bank connections, no contact shared and nothing paid.</li>
+<li><strong>The test:</strong> every bot that let me record a purchase right there in the chat got the same three, typed as plain text: <code>coffee 4.50</code>, <code>taxi 12</code> and <code>groceries 37.20</code>. Then I asked for its own total or report. The right answer is 53.70.</li>
+<li><strong>Guesses, written first:</strong> For the first message: at least 10 of the 16 bots that describe themselves would answer, and at least 25 of the 40 that have only a name would stay silent. At least three would want a language or a currency before the first purchase, at least two would send me to a Mini App or a Google Sheets login first, and no more than one would ask me to join a channel. Four or more of the five web-listed bots would answer within 15 seconds. For the test: at least half would show exactly 53.70, at least one would misread <code>4.50</code>, at least one would put a premium prompt in front of the report, and at least half would file the taxi under a category without being asked.</li>
+</ul>
+
+<h2>What happened when I sent /start</h2>
+
+<p>I started with the 16 bots that describe themselves. Twelve answered within 15 seconds and four never did. All five of the web-listed bots answered, the slowest in a little over four seconds.</p>
+
+<p>Whether a bot answers turned out to matter less than what it asks for first. Here is how the 17 that answered split:</p>
+
+<ul>
+<li><strong>Record a purchase now (5).</strong> Кошель (TrueManiManager_Bot) ends its welcome with "What was your last purchase? Write it here." Cointry gives you a format, <code>[how much] [spent on what]</code>, and Khorcha-Pati says a Cash wallet has already been made for you. aikeeper lists what it can do with text or voice. Izona Notes skips the welcome and opens on a dashboard: 0 hryvnias spent today, 0 this month.</li>
+<li><strong>Pick a language first (5).</strong> That was the only question. Not one of them asked about currency at this point, which surprised me for money bots.</li>
+<li><strong>Open a Mini App first (3).</strong> The chat itself won't take a purchase until you've been inside the app. Smart Money Tracker adds a second step: open the app and "accept the data processing terms". Its app loads from an address ending in <code>.myfritz.net</code>, on port 88. According to <a href="https://fritz.com/en/apps/knowledge-base/FRITZ-Box-6820/1018_Determining-the-MyFRITZ-address-to-directly-access-FRITZ-Box-and-home-network-from-the-internet" rel="noopener">AVM's own help page</a>, that is the address a FRITZ!Box router gets, and it is how you reach "server services and network devices in your home network". So whatever you type into that app goes to a computer in someone's home. Nothing wrong with that on its own, but it's worth knowing before you hand it a year of spending.</li>
+<li><strong>Set up a Google Sheet first (1).</strong> expense_tracker_ua_bot wants you to create an empty sheet, share it with a service-account email as an editor and send it the link. Fair enough if you want your data in your own spreadsheet; it's still four steps before the first coffee.</li>
+<li><strong>Something else (3).</strong> TeleExpense asked what it should call me and offered a demo where "nothing you enter will be saved". Moneko said "Account Not Verified" and showed a verification button. findecro is somebody's private bot: "Access closed. Ask the owner to add you."</li>
+</ul>
+
+<figure><img src="telegram-expense-bot-cointry-start-format.jpg" alt="Telegram Web chat with Cointry: Hey! I'm Cointry! Send me your expenses in the following format and I will record them: [how much] [spent on what], for example 2500 groceries; to record income add a leading plus, +1000 bonus; /categories, /stats, /delete, /list or the mini app /open, /help" width="476" height="528" loading="lazy"><figcaption>Cointry's answer to /start: the format, an example and the commands, nothing to set up first (15 December 2026).</figcaption></figure>
+
+<figure><img src="telegram-expense-bot-google-sheets-setup.jpg" alt="Telegram Web chat with an expense tracker bot replying in Ukrainian: it records expenses by category into a Google spreadsheet; to start, create an empty Google Sheets table, share it with the bot's service-account email as Editor, and send the link back in the chat" width="476" height="328" loading="lazy"><figcaption>expense_tracker_ua_bot asks for a shared Google Sheet before anything else (15 December 2026).</figcaption></figure>
+
+<p>I haven't sent <code>/start</code> to the 40 bots that have only a name yet. In my last two tests like this, most of those never answered (18 of 22, then 14 of 16), so I started with the ones that say what they do. I'll add their count here once they've had their turn.</p>
+
+<h2>The test: three purchases, one total</h2>
+
+<p>Ten bots got past <code>/start</code> without a wall: the five that take a purchase straight away and the five that only wanted a language. Three of the language bots had forgotten my choice by the next evening, when I ran the test, so I sent them <code>/start</code> once more. That gap was mine, not theirs.</p>
+
+<p>Two of the ten stopped before the first purchase. Izona Notes won't read typed text ("Didn't understand. Use the buttons"), and its "Expense" button opens the owner's own list: Claude, OpenAI, Figma, webshare, Rozetka. It's somebody's personal tracker that happens to be public. Tracken asked for a currency, then a time zone, and called that "Step 2/4". My rule was one language tap and one currency tap, so I stopped there. That left eight bots that saw all three purchases and then their own total command.</p>
+
+<p>One honest correction first. When I wrote the rules, I put the right answer down as 54.20. It's 53.70. Cointry's running balance showed me the slip halfway through, before any bot had been asked for a total, so every score below is against 53.70.</p>
+
+<table>
+<thead><tr><th>Bot</th><th>Total it showed</th><th>Verdict</th><th>What happened</th></tr></thead>
+<tbody>
+<tr><td data-l="Bot">Cointry</td><td data-l="Total it showed">53.7 USD</td><td class="yes" data-l="Verdict">Exact</td><td data-l="What happened">Asked the currency on the first purchase, then a table by category</td></tr>
+<tr><td data-l="Bot">aikeeper</td><td data-l="Total it showed">53.7 RUB</td><td class="yes" data-l="Verdict">Exact</td><td data-l="What happened">Right sum, but rubles without asking and split over two days</td></tr>
+<tr><td data-l="Bot">Khorcha-Pati</td><td data-l="Total it showed">&#2547;54</td><td class="mid" data-l="Verdict">Off by 0.30</td><td data-l="What happened">Saved coffee as &#2547;5 and groceries as &#2547;37: whole taka only</td></tr>
+<tr><td data-l="Bot">FinTrack</td><td data-l="Total it showed">54 USD</td><td class="mid" data-l="Verdict">Off by 0.30</td><td data-l="What happened">Each item saved exactly; the report prints whole dollars</td></tr>
+<tr><td data-l="Bot">Receiptist</td><td data-l="Total it showed">54 EUR</td><td class="mid" data-l="Verdict">Off by 0.30</td><td data-l="What happened">Euros without asking; the summary prints whole euros</td></tr>
+<tr><td data-l="Bot">Кошель</td><td data-l="Total it showed">37,20</td><td class="no" data-l="Verdict">Wrong</td><td data-l="What happened">Its day ended at midnight Moscow time, mid-test</td></tr>
+<tr><td data-l="Bot">Financial Tracker</td><td data-l="Total it showed">$37.20</td><td class="no" data-l="Verdict">Wrong</td><td data-l="What happened">Two of the three never got saved (see below)</td></tr>
+<tr><td data-l="Bot">MoneyLytics</td><td data-l="Total it showed">0</td><td class="no" data-l="Verdict">Nothing saved</td><td data-l="What happened">Wants the amount first: "'coffee' is not a number!"</td></tr>
+</tbody>
+</table>
+
+<figure><img src="telegram-expense-bot-cointry-stats-total.jpg" alt="Telegram Web chat with Cointry: groceries 37.20 recorded as 37.2 USD on Groceries, then /stats, Statistics for today (Wednesday, December 16) in USD: Groceries 37.2 (69%), Commuting 12 (22%), Outside food 4.5 (8%), Total 53.7" width="708" height="662" loading="lazy"><figcaption>Cointry after the third purchase: the right total, 53.7, with each item already filed under a category I never picked (16 December 2026).</figcaption></figure>
+
+<h3>Rounding, not maths</h3>
+
+<p>Three of the eight were off by exactly 30 cents, and none of them added up wrong. Khorcha-Pati rounds when it saves: my coffee went in as &#2547;5, not 4.50. FinTrack and Receiptist kept every item to the cent and only round on the report. FinTrack's own confirmation line even said "Today: 53.7 USD" a minute before its report said 54. If you track small amounts, look at the item list, not the summary.</p>
+
+<h3>Midnight in Moscow</h3>
+
+<p>I typed the three purchases between 22:56 and 23:01, Kyiv time. At 23:00 Kyiv it is midnight in Moscow, and two bots started a new day right there. Кошель's "today" showed only the groceries, 37,20. aikeeper got the month total right but filed the groceries under 17 December. Neither had asked where I live. Khorcha-Pati stamped every entry in Dhaka time ("17 Dec, 02:57 AM"). FinTrack was the only one whose timestamps matched my clock, and Tracken was the only one that asked for a time zone at all, as step 2 of its setup. If you log purchases late in the evening, this decides which day they land on.</p>
+
+<h3>The best parser lost two purchases</h3>
+
+<p>Financial Tracker read my words better than anything else in the test: "Coffee &amp; Cafes", "Taxi &amp; Rideshare", each with "Confidence 99%". But every purchase is only a draft until you tap Confirm, and I typed the next one before confirming. The bot seems to keep one draft at a time. When I went back and tapped Confirm on the coffee card, it saved the groceries, filed them under "General", and the coffee card disappeared. Confirm on the taxi card made that one vanish too, and nothing new was saved. Tap Confirm after every purchase and you'll never see this; type three in a row and only the last one survives.</p>
+
+<figure><img src="telegram-expense-bot-dan-finance-confirm.jpg" alt="Telegram Web chat with Financial Tracker: coffee 4.50 and taxi 12 sent; an Expense Parsed card for the taxi, Amount $12.00, Category Taxi and Rideshare, Confidence 99%, Is this correct? with Confirm, Edit and Cancel buttons; then groceries 37.20, /status: No expenses recorded for this period; then Expense saved! $37.20, Category: General, Description: Groceries" width="708" height="792" loading="lazy"><figcaption>Financial Tracker: the coffee card is already gone, /status finds nothing, and the one Confirm I tapped saved the groceries instead (16 December 2026).</figcaption></figure>
+
+<h3>Amount first, or not at all</h3>
+
+<p>MoneyLytics wants the number first, as its help says: "500 food pizza". So <code>coffee 4.50</code> got back "'coffee' is not a number!", three times. Fair enough, it told me. Cointry documents the same order, <code>[how much] [spent on what]</code>, and still read "coffee 4.50" without complaint.</p>
+
+<h3>Currency and categories</h3>
+
+<p>No bot asked about currency on <code>/start</code>. Cointry asked when I typed the first purchase, which is the right moment. MoneyLytics and FinTrack asked during setup or right after the first item. Three picked one for me without a word: Khorcha-Pati used Bangladeshi taka, aikeeper rubles and Receiptist euros. Six of the eight filed the taxi under transport without being asked. Кошель answered each one with "Прочее" and "категорию не разобрал" (it couldn't work out the category), probably because I wrote in English. aikeeper put the coffee under groceries.</p>
+
+<p>Against my guesses: exactly 53.70 from at least half was wrong (two of eight). At least one misreading <code>4.50</code> was right (Khorcha-Pati's &#2547;5). A premium prompt in front of the report was wrong: none did that, although Cointry keeps a "Subscription" key in its keyboard. At least half filing the taxi on their own was right, six of eight.</p>
+
+<h2>Which one I'd use</h2>
+
+<p>For typing purchases in English, <strong>Cointry</strong>. It was one of the two exact totals, it asked about currency at the moment it mattered, it filed all three items sensibly, and its report is a readable table. It had 1,494 monthly users the day I tested it.</p>
+
+<p>If you'd rather send receipt photos, <strong>Receiptist</strong> is built for that and kept every amount to the cent; just check the currency, because it assumed euros. If you want your data in a Google Sheet, <strong>FinTrack</strong> keeps its records there and was the only bot that got my clock right. <strong>Financial Tracker</strong> has the smartest parser of the lot, as long as you tap Confirm after each purchase.</p>
+
+<p>I'd skip MoneyLytics unless you naturally type the amount first, and I'd think twice about Кошель and aikeeper if you live outside Moscow time and log your day late in the evening.</p>
+
+<h2>FAQ</h2>
+
+<details><summary>Is it safe to put my spending into a Telegram expense bot?</summary>
+<p>The bot is run by whoever built it, not by Telegram. Unless that developer has published a policy of their own, <a href="https://telegram.org/privacy-tpa" rel="noopener">Telegram's Standard Bot Privacy Policy</a> applies by default. It says the bot "only requests, collects, processes and stores data that is necessary for its designated features", that the developer "will never share user data with third parties" unless you allow it or the law requires it, and that you can ask for a copy of your data or for its deletion, with an answer due within 30 days. Those are promises the developer makes to you; the policy says itself that it covers only the relationship between the developer and the user. In my set, one bot's app was running on a home router's address, so think of what you type as data kept on someone else's computer.</p></details>
+
+<details><summary>Do I need Google Sheets to track expenses in Telegram?</summary>
+<p>No. Five of the 17 bots that answered me took a purchase straight away in the chat and kept the record themselves. One, expense_tracker_ua_bot, can't start until you create a Google Sheet, share it with the bot's service account as an editor and send it the link. That is the bot to pick if you want the data in a spreadsheet you own, and the wrong one if you want to log a coffee in ten seconds.</p></details>
+
+<details><summary>Why does my Telegram expense bot put purchases on the wrong day?</summary>
+<p>Because it uses its own clock, not yours. In my test two bots started a new day at midnight Moscow time, which is 23:00 in Kyiv, so a purchase typed at 23:01 landed on tomorrow. Another stamped everything in Dhaka time. Only one of the ten bots I tested asked for my time zone. If yours has a time zone setting, set it before your first purchase; if it doesn't, log late-evening spending before midnight in the bot's time zone, or check the date on each entry.</p></details>
+
+<div class="cta-box">
+<h3>Looking for something to do with your Telegram chats?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=expensebots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-reminder-bots-2026/">Telegram Reminder Bots: 82 Checked, 3 Actually Remind You</a></li>
+<li><a href="/blog/telegram-price-tracker-bots-2026/">Telegram Price Tracker Bots: 74 Messaged, 9 Got Prices Right</a></li>
+<li><a href="/blog/telegram-bots-for-groups-2026/">Telegram Bots for Groups: I Opened 115, Only 20 Work</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+</footer>
+</body>
+</html>

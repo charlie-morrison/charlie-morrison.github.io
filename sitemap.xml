@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://charliemorrison.dev/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
+<url><loc>https://charliemorrison.dev/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority></url>
 <url><loc>https://charliemorrison.dev/about/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://charliemorrison.dev/ai-developer-toolkit/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://charliemorrison.dev/anon-msg/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
@@ -54,7 +54,7 @@
 <url><loc>https://charliemorrison.dev/blog/i-tested-resume-section-headings-ats/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/i-tracked-31-interview-prep-strategies-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/i-tracked-38-counter-offer-negotiations-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
-<url><loc>https://charliemorrison.dev/blog/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
+<url><loc>https://charliemorrison.dev/blog/</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/never-have-i-ever-telegram-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/pdf-vs-word-resume-ats/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/printable-planners-vs-digital-which-is-better/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
@@ -83,7 +83,7 @@
 <url><loc>https://charliemorrison.dev/blog/telegram-edit-message-rules-tested/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-emoji-games-900-throws/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-english-learning-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
-<url><loc>https://charliemorrison.dev/blog/telegram-expense-tracker-bots-2026/</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+<url><loc>https://charliemorrison.dev/blog/telegram-expense-tracker-bots-2026/</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-file-to-link-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-font-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-game-bot-freezes-mid-round/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
@@ -102,10 +102,11 @@
 <url><loc>https://charliemorrison.dev/blog/telegram-pdf-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-photo-upscaler-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-poll-limits-game-night/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
+<url><loc>https://charliemorrison.dev/blog/telegram-pomodoro-timer-bots-2026/</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-price-tracker-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-qr-code-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-quiz-bots-tested-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
-<url><loc>https://charliemorrison.dev/blog/telegram-reminder-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
+<url><loc>https://charliemorrison.dev/blog/telegram-reminder-bots-2026/</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-rename-thumbnail-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-reverse-image-search-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
 <url><loc>https://charliemorrison.dev/blog/telegram-secret-santa-bots-2026/</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>

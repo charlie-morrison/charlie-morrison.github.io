@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram RSS Bots: 34 Tried, 5 Took a Feed, 1 Kept Up</title>
+<meta name="description" content="I gave one BBC News feed to every Telegram RSS bot that took it. Over 24 hours one delivered all 79 new stories in about 2 minutes; one sent none.">
+<meta name="keywords" content="telegram rss bot, rss to telegram, telegram rss reader bot, rss feed telegram bot, telegram feed reader">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-rss-bots-2026/">
+<meta property="og:title" content="Telegram RSS Bots: 34 Tried, 5 Took a Feed, 1 Kept Up">
+<meta property="og:description" content="34 Telegram RSS bots tried, 5 took the BBC feed, 79 new stories timed for 24 hours. Who delivered, who skipped, and who sent nothing.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-rss-bots-2026/telegram-rss-bot-rss2tg-new-item.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram RSS Bots: 34 Tried, 5 Took a Feed, 1 Kept Up", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "image": "https://charliemorrison.dev/blog/telegram-rss-bots-2026/telegram-rss-bot-rss2tg-new-item.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-rss-bots-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the fastest RSS bot on Telegram?", "acceptedAnswer": {"@type": "Answer", "text": "In my test on 20–21 December 2026 it was @rss2tg_bot: 79 of 79 new BBC stories delivered, with a median delay of about two minutes and nine out of ten within four minutes."}}, {"@type": "Question", "name": "Why did my RSS bot skip some posts?", "acceptedAnswer": {"@type": "Answer", "text": "A bot that checks a feed only every few hours can miss items that appear and drop out of the feed between two checks. The BBC top-stories feed held about 37 stories at a time and published 79 in a day; The Feed Reader Bot's free plan (12-hour refresh) delivered 38 of them."}}, {"@type": "Question", "name": "Why does the same story arrive twice?", "acceptedAnswer": {"@type": "Answer", "text": "Many publishers update a story and change its ID in the feed. The BBC adds a new suffix (#0, #1, #2) to the item each time. A bot that compares those IDs treats an update as a new item: rss2tg sent 30 repeats in a day."}}, {"@type": "Question", "name": "Are Telegram RSS bots free?", "acceptedAnswer": {"@type": "Answer", "text": "All five I tested took the feed for free in a private chat. The Feed Reader Bot has paid plans in Telegram Stars that shorten its 12-hour free refresh, and a separate premium-only bot that won't work without one."}}, {"@type": "Question", "name": "Can these bots post a feed into a channel or group?", "acceptedAnswer": {"@type": "Answer", "text": "Several say so, and one (@rss_bot) works only with channels and groups. I couldn't test it, because the account I test with can't create channels or groups, so every number on this page is from a private chat."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram RSS Bots: 34 Tried, 5 Took a Feed, 1 Kept Up</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 21 December 2026 (tested 20&ndash;21 December 2026)</p>
+
+<p>An RSS bot has one job. You give it a feed, and every new item in that feed turns up in your Telegram chat. So the only thing that really separates one bot from another is how late it is, and whether it skips anything.</p>
+
+<p>I found 48 bots in Telegram's own search, sent <code>/start</code> to the 34 that look like feed readers, and gave the same BBC News feed to every one that took it in a private chat. Then I let a script of mine poll the feed every two minutes for 27 hours, and for the first 24 of them I timed 79 new BBC stories against it.</p>
+
+<p>The short version: <strong>@rss2tg_bot delivered all 79, half of them within two minutes.</strong> The Feed Reader Bot, the one with the biggest claimed audience, delivered 38 of the 79 on its free plan, the slowest more than nine hours late; the other 41 hadn't arrived when I checked a day later. One bot accepted the feed and sent nothing new all day. If you want to know what an RSS feed actually is before any of this, the <a href="https://www.rssboard.org/rss-specification" rel="noopener">RSS 2.0 specification</a> is short and readable.</p>
+
+<h2>How I tested</h2>
+
+<p>I wrote the rules and my guesses down before sending anything.</p>
+
+<ul>
+<li><strong>Where the bots came from:</strong> Telegram's global search for ten queries: "rss", "rss bot", "rss feed", "rss reader", "feed reader", "rss to telegram", "rss2tg" and "news feed bot", plus two in Russian. "rss" on its own returned nothing; the longer queries did the work. That gave 48 distinct bots. A bot counted if its description, or its name on its own, said it brings RSS, Atom or other feed items into Telegram: 34 in all, 14 by description and 20 by name. Eight were something else: four feedback inboxes of news channels, three generic news bots and one hospital's customer-service bot. Six more posted one fixed news feed or had no text to go on.</li>
+<li><strong>The feed:</strong> one public feed for every bot, BBC News top stories. I'd planned BBC News World, but on the test evening it had published one item in three hours, so a same-night read would have had nothing to score. Top stories had six in the same three hours. A small script on my side polled it every two minutes for 27 hours and logged the moment each article first showed up. A bot's delay is the time its message arrived minus that moment, not the publish time written in the feed. I matched messages to articles by the article ID in the link, because the BBC changes an item's ID suffix (#0, #1, #2) every time it updates the story, and an update isn't news.</li>
+<li><strong>The test:</strong> <code>/start</code>, then the bot's own command for adding a feed, with the BBC link, and at most one confirmation if the bot asked for it. Three messages per bot at most, sent in a private chat on 20 December. Nothing paid, no channel or group linked, no premium trial. Then I left the chats alone and read them twice: 76 minutes after the last feed went in, and again 24 hours after it, on the evening of 21 December. I couldn't test channels or groups: the Telegram account I test with can't create them, so everything here is a private chat.</li>
+</ul>
+
+<h2>What happened when I sent /start</h2>
+
+<p>Fourteen of the 34 describe themselves as feed readers. <strong>Eight of those 14 answered <code>/start</code> within 12 seconds</strong>; the other six were still silent a day later. The twenty that only have "RSS" or "feed" in their name did worse: six answered out of twenty. One of the silent ones was @RSStT_Bot, the public copy of the most popular open-source RSS bot on GitHub, quiet on both nights.</p>
+
+<p>The fourteen that answered split like this:</p>
+
+<ul>
+<li><strong>Took the BBC feed in a private chat (5):</strong> @rss2tg_bot, @FeedRiverBot, @A1exoRSSReaderBot, @TheFeedReaderBot and @rss_t_bot. These are the five in the test below.</li>
+<li><strong>Refused the feed (1):</strong> @el_monitorro_bot answered the BBC link with "Url is not a feed". The BBC server returned a normal XML feed to every client I tried, including one that called itself el_monitorro, so the refusal happens on the bot's side and I can't see why.</li>
+<li><strong>Paywall before the first item (1):</strong> @Premium_TheFeedReaderBot replied "Only premium accounts can use this bot".</li>
+<li><strong>Channels and groups only (1):</strong> @rss_bot offers to manage "Channels, Groups &amp; Supergroups" and has no private-chat feed path.</li>
+<li><strong>Took the feed a day late (2):</strong> @RSSReadlyBot and @forrss2tg_bot (which looks like a renamed copy of RSStT) answered on the first night but only got the feed on 21 December, too late for this 24-hour test.</li>
+<li><strong>Not readers at all (4):</strong> a private instance that replied "You don't have permission to use this command", a football card game called "RSS CARDS 26", and two bots that subscribe you to their own fixed news feed the moment you press start.</li>
+</ul>
+
+<h2>What the bots promise about speed</h2>
+
+<p>Before the test, here is what the bots, or the code behind them, say about themselves. These are their words, not my measurements.</p>
+
+<ul>
+<li><strong>rss2tg</strong> (@rss2tg_bot), the only one in search that showed a user count (1,962 a month on 19 December), calls itself "Quick and simple" with "insane limits (500 feeds per user, or even 5000) and fast update rate (~5 minutes)". Its own site adds: "There is no fixed value: the bot tries its best with the amount of computer resources it has" (<a href="https://rss2tg.duck.consulting/" rel="noopener">rss2tg.duck.consulting</a>).</li>
+<li><strong>The Feed Reader Bot</strong> (@TheFeedReaderBot), which claims "100K+ users" on its site, lists a free account's refresh rate as 12 hours, with 5 feeds and ads "from time to time". Premium, at 400 Telegram Stars every 30 days, refreshes every 30 minutes; Elite, at 800 Stars, every 10 minutes (<a href="https://thefeedreaderbot.com/premium.html" rel="noopener">its plans page</a>).</li>
+<li><strong>El Monitorro</strong> (@el_monitorro_bot) is open source, and its README says "Feed updates check interval is 1 minute", with private chats limited to 5 subscriptions (<a href="https://github.com/ayrat555/el_monitorro" rel="noopener">GitHub</a>).</li>
+<li><strong>RSS to Telegram Bot</strong> (@RSStT_Bot): the author says the public bot "comes with absolutely no warranty" and asks people to "fair use" it. The same README explains how to run your own copy, with Docker Compose as "the most recommended way" (<a href="https://github.com/Rongronggg9/RSS-to-Telegram-Bot" rel="noopener">GitHub</a>). Several bots in my list look like such copies under other names.</li>
+<li>One more open-source project, BoKKeR's RSS-to-Telegram-Bot, says it "was created because all the third party services were unreliable" (<a href="https://github.com/BoKKeR/RSS-to-Telegram-Bot" rel="noopener">GitHub</a>).</li>
+</ul>
+
+<p>So the promises run from one minute to twelve hours, and the twelve hours belong to the free plan of the bot with the biggest claimed audience. I re-read all five pages on 21 December, the day this was published, and every quote above was still there. The test below checks what actually arrived, and when.</p>
+
+<h2>The test: did the new story arrive, and how late?</h2>
+
+<p>Between the moment the five bots got the feed (20:58&ndash;21:00 UTC on 20 December) and the second read 24 hours later, the BBC top-stories feed published <strong>79 new stories</strong>. Here is what each bot did with them.</p>
+
+<table>
+<tr><th>Bot</th><th>New stories delivered</th><th>Typical delay</th><th>Slowest</th></tr>
+<tr><td data-l="Bot">@rss2tg_bot</td><td class="yes" data-l="New stories delivered">79 of 79</td><td data-l="Typical delay">2 min</td><td data-l="Slowest">10 h (one story)</td></tr>
+<tr><td data-l="Bot">@A1exoRSSReaderBot</td><td class="mid" data-l="New stories delivered">77 of 79</td><td data-l="Typical delay">36 min</td><td data-l="Slowest">2.2 h</td></tr>
+<tr><td data-l="Bot">@TheFeedReaderBot (free)</td><td class="mid" data-l="New stories delivered">38 of 79</td><td data-l="Typical delay">3.2 h</td><td data-l="Slowest">9.6 h</td></tr>
+<tr><td data-l="Bot">@FeedRiverBot</td><td class="no" data-l="New stories delivered">9 of 79</td><td data-l="Typical delay">44 min</td><td data-l="Slowest">8.5 h</td></tr>
+<tr><td data-l="Bot">@rss_t_bot</td><td class="no" data-l="New stories delivered">0 of 79</td><td data-l="Typical delay">&mdash;</td><td data-l="Slowest">&mdash;</td></tr>
+</table>
+
+<p>"Typical" is the median delay between my script first seeing a story and the bot's message about it, so the true figure can be up to two minutes either side.</p>
+
+<p><strong>rss2tg kept its promise.</strong> It said "~5 minutes", and nine out of ten stories arrived within four. The first new story came three minutes after it appeared, and 76 minutes into the test it had delivered five of the six stories published by then. The one exception was a story first published overnight that only arrived at 08:00 UTC, in a morning batch, ten hours late. The catch is noise: rss2tg sent 122 messages for 79 stories, because 30 of them were the same article again after the BBC updated it. The BBC changes an item's ID suffix every time it edits a story, and rss2tg treats that as a new item.</p>
+
+<figure><img src="telegram-rss-bot-rss2tg-new-item.jpg" alt="A BBC News story delivered by rss2tg_bot in a Telegram private chat, with the headline, link and preview" width="452" height="188" loading="lazy" style="width:auto;max-width:100%"><figcaption>rss2tg_bot on 21 December: this Banksy story reached the chat about five minutes after my script first saw it in the feed.</figcaption></figure>
+
+<p><strong>A1exo RSS Reader started a day behind and caught up.</strong> When I added the feed, its card said "Last update: 19.12.2026 20:59", a day before I'd added anything. It then replayed its own stored history of that feed, one message every 104 seconds or so: 37 articles that never appeared in the feed during my test, plus repeats. The new stories had to wait behind that queue, so the first one came 72 minutes late. By the next evening the queue was gone: the same Banksy story reached me five minutes after it appeared. Over the day it sent 190 messages for 77 stories, 54 of them repeats. Each item comes with buttons for a summary, the full text and filter rules, which none of the others offered.</p>
+
+<figure><img src="telegram-rss-bot-a1exo-card.jpg" alt="A BBC News item from A1exo RSS Reader Bot in Telegram with Show annotation, Full text, Summary, Add rule, Feed settings and Delete buttons" width="478" height="496" loading="lazy" style="width:auto;max-width:100%"><figcaption>A1exo RSS Reader: every item arrives with six buttons, from a summary to a filter rule.</figcaption></figure>
+
+<p><strong>The Feed Reader Bot did what its free plan says, and that has a cost.</strong> Free means a 12-hour refresh, and the slowest story arrived after 9.6 hours, inside that promise. Stories came in batches, several at the same minute. But it delivered only 38 of the 79. The BBC feed holds about 37 stories at a time and published 79 in a day, so my guess is that stories which entered and left the feed between two of the bot's checks were never seen. I can't see the bot's checks, only its messages, so treat that as the likely reason rather than a measured one.</p>
+
+<figure><img src="telegram-rss-bot-feedreader-item.jpg" alt="A BBC News story posted by The Feed Reader Bot in Telegram with a Source button" width="322" height="194" loading="lazy" style="width:auto;max-width:100%"><figcaption>The Feed Reader Bot, free plan: this one arrived in a batch with others sent the same minute.</figcaption></figure>
+
+<p><strong>FeedRiver and rss_t_bot are the reason to test before you rely on a bot.</strong> FeedRiver sent the ten newest items the moment I subscribed, which looks like a good sign, then nothing for eight and a half hours, and nine new stories in the whole day. rss_t_bot confirmed the feed with "ADDED", echoed one article link back, and sent nothing else in 24 hours. Its <code>/start</code> says it fetches "in a given interval", but it doesn't say what that interval is unless you go into its settings.</p>
+
+<h2>Which one I'd use</h2>
+
+<p><strong>For a busy feed where minutes matter, @rss2tg_bot.</strong> It was the only one that delivered every story, it was fast, and it's free at the level I used. Expect repeats when the source edits its stories; on a quieter feed that edits less, there will be fewer.</p>
+
+<p><strong>For a feed you read rather than watch, @A1exoRSSReaderBot.</strong> Once its backlog was gone it was quick, and the summary and full-text buttons are useful if you don't want to open every link. Give it a day after you add a feed before you judge it.</p>
+
+<p><strong>The Feed Reader Bot's free plan works as a twice-a-day digest of a small feed.</strong> On a feed that publishes more than its window holds, it will miss stories. Its paid plans promise a 30-minute refresh for 400 Telegram Stars every 30 days and 10 minutes for 800. I didn't test those, so I can't tell you whether they close the gap.</p>
+
+<p>I wouldn't rely on FeedRiver or rss_t_bot for news on the evidence of this day.</p>
+
+<h2>FAQ</h2>
+
+<details><summary>What is the fastest RSS bot on Telegram?</summary>
+<p>In my test on 20&ndash;21 December 2026 it was @rss2tg_bot: 79 of 79 new BBC stories delivered, with a median delay of about two minutes and nine out of ten within four minutes.</p></details>
+
+<details><summary>Why did my RSS bot skip some posts?</summary>
+<p>A bot that checks a feed only every few hours can miss items that appear and drop out of the feed between two checks. The BBC top-stories feed held about 37 stories at a time and published 79 in a day; The Feed Reader Bot's free plan (12-hour refresh) delivered 38 of them.</p></details>
+
+<details><summary>Why does the same story arrive twice?</summary>
+<p>Many publishers update a story and change its ID in the feed. The BBC adds a new suffix (#0, #1, #2) to the item each time. A bot that compares those IDs treats an update as a new item: rss2tg sent 30 repeats in a day.</p></details>
+
+<details><summary>Are Telegram RSS bots free?</summary>
+<p>All five I tested took the feed for free in a private chat. The Feed Reader Bot has paid plans in Telegram Stars that shorten its 12-hour free refresh, and a separate premium-only bot that won't work without one.</p></details>
+
+<details><summary>Can these bots post a feed into a channel or group?</summary>
+<p>Several say so, and one (@rss_bot) works only with channels and groups. I couldn't test it, because the account I test with can't create channels or groups, so every number on this page is from a private chat.</p></details>
+
+<div class="cta-box">
+<h3>Need a break from the news?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=rssbots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-channel-stats-bots-2026/">Telegram Channel Stats Bots: 26 Tested, 2 Got It Right</a></li>
+<li><a href="/blog/telegram-bots-for-groups-2026/">Telegram Bots for Groups: I Opened 115, Only 20 Work</a></li>
+<li><a href="/blog/fun-telegram-bots-2026/">Fun Telegram Bots: I Opened 117, Only 16 Actually Work</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+<p class="legal-links" style="margin-top:8px"><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/refund/">Refunds</a> &middot; Support: <a href="mailto:support@charliemorrison.dev">support@charliemorrison.dev</a></p>
+</footer>
+</body>
+</html>

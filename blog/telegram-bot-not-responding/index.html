@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram Bot Not Responding? Half of 2,313 Never Answered</title>
+<meta name="description" content="I sent /start to 2,313 Telegram bots and 52% never answered. How to tell a dead bot in 15 seconds, why two ticks prove nothing, and what to do next.">
+<meta name="keywords" content="telegram bot not responding, telegram bot not responding to start, telegram bot not working, telegram bot stopped responding, is my telegram bot dead">
+<link rel="canonical" href="https://charliemorrison.dev/blog/telegram-bot-not-responding/">
+<meta property="og:title" content="Telegram Bot Not Responding? Half of 2,313 Never Answered">
+<meta property="og:description" content="2,313 bots messaged, 1,212 silent. The line under the name tells you more than the two ticks.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/telegram-bot-not-responding/telegram-bot-not-responding-live-vs-dead.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram Bot Not Responding? Half of 2,313 Never Answered", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "image": "https://charliemorrison.dev/blog/telegram-bot-not-responding/telegram-bot-not-responding-live-vs-dead.jpg", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/telegram-bot-not-responding/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my Telegram bot not responding to /start?", "acceptedAnswer": {"@type": "Answer", "text": "Most often because the program behind it has stopped. Of 2,313 bots I messaged between September and December 2026, 52% didn't answer /start within a day. Check with @BotFather that your own account is fine, then try the bot once more the next day."}}, {"@type": "Question", "name": "How long should a Telegram bot take to reply?", "acceptedAnswer": {"@type": "Answer", "text": "About a second. In 212 timed tests nine out of ten replies came within about a second and the slowest took just over four. If nothing has come after 15 seconds, the chance of an answer later that day was about 2%."}}, {"@type": "Question", "name": "Do two ticks mean the bot has read my message?", "acceptedAnswer": {"@type": "Answer", "text": "No. All 1,202 silent bots I checked show my message with two ticks. The ticks don't tell you whether the bot's program is running."}}, {"@type": "Question", "name": "How can I tell if a Telegram bot is still active?", "acceptedAnswer": {"@type": "Answer", "text": "Look under its name in the chat. Bots showing 1,000 or more users answered 94% of the time in my tests. Bots showing only the word \"bot\" answered 39% of the time."}}, {"@type": "Question", "name": "Will a bot answer my old message when it comes back online?", "acceptedAnswer": {"@type": "Answer", "text": "Only if it comes back within a day. Telegram's documentation says waiting updates are not kept longer than 24 hours, so after that you need to send the message again."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>Telegram Bot Not Responding? Half of 2,313 Never Answered</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 23 December 2026 (bots messaged 7 September to 21 December 2026)</p>
+
+<p>You press Start and nothing happens. You send <code>/start</code> again. Two ticks appear under it, so the message clearly arrived, and still nothing. Is it you, your phone, or the bot?</p>
+
+<p>Most likely it's the bot. Since September I've sent <code>/start</code> to <strong>2,313 Telegram bots</strong> while testing them for this blog, and <strong>1,212 of them, 52%, didn't answer within a day</strong>. Nearly all of those never wrote anything at all.</p>
+
+<p>The short version:</p>
+
+<ul>
+<li><strong>Give it 15 seconds.</strong> Bots that work answer almost at once. After about 15 seconds of silence, only 2% of the quiet ones replied within the next day.</li>
+<li><strong>Look at the line under the bot's name.</strong> If it shows a number of users, the bot is probably alive. If it only says "bot", it's more likely dead than not.</li>
+<li><strong>Ignore the two ticks.</strong> Every dead bot I checked shows them too.</li>
+<li><strong>Try once more tomorrow, not ten times today.</strong> Then look for another bot.</li>
+</ul>
+
+<h2>Where these numbers come from</h2>
+
+<p>I test Telegram bots by topic: games, music, reminders, file tools, anonymous chats and so on, around 45 topics so far. For each one I collect bots from Telegram's own search and from lists on the web, then send each one <code>/start</code> in a private chat and wait 9 to 15 seconds, depending on the night. For this post I went back through all of those chats on 23 December and checked how each one ended.</p>
+
+<p>So this is one account, mostly English search words, and a pile of bots an ordinary person would find by searching. It isn't a random sample of every bot on Telegram. I left out my own bots, and bots whose accounts have been deleted since I wrote to them, because those chats no longer show a name I can match.</p>
+
+<h2>What 2,313 bots did with /start</h2>
+
+<table>
+<thead><tr><th>First answer</th><th>Bots</th><th>Share</th></tr></thead>
+<tr><td data-l="First answer">Within the 9 to 15 seconds I waited</td><td class="yes" data-l="Bots">1,073</td><td data-l="Share">46.4%</td></tr>
+<tr><td data-l="First answer">After that, but within a minute</td><td class="mid" data-l="Bots">16</td><td data-l="Share">0.7%</td></tr>
+<tr><td data-l="First answer">Between a minute and a day</td><td class="mid" data-l="Bots">12</td><td data-l="Share">0.5%</td></tr>
+<tr><td data-l="First answer">Not within a day</td><td class="no" data-l="Bots">1,212</td><td data-l="Share">52.4%</td></tr>
+</table>
+
+<p>There's almost nothing between "at once" and "never". In the 212 tests where my script timed the first reply, nine out of ten came within about a second, and the slowest took just over four.</p>
+
+<p>Ten of the 1,212 did write to me later, from two days to almost three months after <code>/start</code>. Those messages were things like discount countdowns, a VPN advert and a "new anonymous message". I don't count an advert in December as an answer to a question from September. And at least 176 of the silent bots got a second, different message from me, such as <code>/help</code>, <code>/stop</code> or a test file. They ignored that as well.</p>
+
+<h2>The best sign is under the bot's name</h2>
+
+<p>Open the chat and look at the small grey line below the bot's name. Some bots show a user count there, others just the word "bot". That count is Telegram's own: monthly active users, which its developer documentation says "may be absent for small bots" (<a href="https://core.telegram.org/constructor/user" rel="noopener">User object</a>). It turned out to be the best predictor I have.</p>
+
+<table>
+<thead><tr><th>Line under the name</th><th>Bots</th><th>Never answered</th></tr></thead>
+<tr><td data-l="Line under the name">Just "bot", no number</td><td data-l="Bots">1,924</td><td class="no" data-l="Never answered">61%</td></tr>
+<tr><td data-l="Line under the name">Under 100 users</td><td data-l="Bots">32</td><td class="no" data-l="Never answered">41%</td></tr>
+<tr><td data-l="Line under the name">100 to 999</td><td data-l="Bots">62</td><td class="mid" data-l="Never answered">24%</td></tr>
+<tr><td data-l="Line under the name">1,000 to 9,999</td><td data-l="Bots">81</td><td class="yes" data-l="Never answered">9%</td></tr>
+<tr><td data-l="Line under the name">10,000 to 99,999</td><td data-l="Bots">139</td><td class="yes" data-l="Never answered">7%</td></tr>
+<tr><td data-l="Line under the name">100,000 and up</td><td data-l="Bots">75</td><td class="yes" data-l="Never answered">1%</td></tr>
+</table>
+
+<p>"Never answered" here means not within a day, and I read the counts on 23 December. Some of these groups are small, 32 bots in one of them, but every step up in users brings fewer silent bots.</p>
+
+<figure><img src="telegram-bot-not-responding-live-vs-dead.jpg" alt="Two Telegram bot chats with the same /start message and two ticks: Skeddy shows 21,983 users and replied, RssReader shows only the word bot and never replied" width="710" height="822" loading="lazy"><figcaption>The same message to two bots. Skeddy (21,983 users) answered in the same minute. RssReader got my message on 20 December and still hasn't answered. The ticks are identical.</figcaption></figure>
+
+<p>The second sign is the description, the text a bot shows before you press Start. Of the bots that had one, 37% never answered. Of the bots with an empty one, 68% didn't. Put the two together and the gap gets very wide: no user count and no description meant 70% silent, while both present meant 10%.</p>
+
+<p>There are exceptions. Eighteen of the 295 bots with 1,000 or more users never answered me, including @ugcmusicbot, which shows more than 1.4 million. At least one of them isn't dead, it just doesn't talk: @tapps, a catalogue of Telegram mini apps, ignored my message in November but opened fine from its menu button. So if a busy bot is silent, look for a button next to the message field before you give up.</p>
+
+<h2>Two ticks don't mean the bot is there</h2>
+
+<p>I expected the ticks to be useful. My guess, written down before I looked, was that dead bots would mostly show one tick, because nobody had picked the message up.</p>
+
+<p>That was completely wrong. Of the silent bots, 1,202 have my message as the last thing in the chat, and <strong>all 1,202 show it as read</strong>. Not one is stuck on a single tick. In a chat with a person, two ticks tell you they've opened it. In a chat with a bot they tell you nothing about whether anyone is home.</p>
+
+<p>Telegram doesn't offer another status to check either. Its own introduction to bots says they "don't have 'last seen' or online statuses" and "instead they show a 'bot' label in the chat" (<a href="https://core.telegram.org/bots" rel="noopener">core.telegram.org/bots</a>).</p>
+
+<h2>How long is it worth waiting?</h2>
+
+<p>Of the 1,240 bots that were quiet when I stopped watching, 28 answered later the same day. That's 2.3%. Sixteen needed less than a minute, and the slowest took fifteen and a half hours.</p>
+
+<p>There's a reason it stops there. A message to a bot waits on Telegram's servers until the bot collects it, but Telegram's documentation for developers says such updates "will not be kept longer than 24 hours" (<a href="https://core.telegram.org/bots/api#getting-updates" rel="noopener">Bot API</a>). If a bot is down for an hour, it can come back and answer you late. If it's down for two days, your <code>/start</code> is gone, and the bot will never know you wrote.</p>
+
+<p>So sending <code>/start</code> five times in a row does nothing useful, while sending it once more tomorrow does. If the bot has come back by then, it gets a fresh message.</p>
+
+<h2>First make sure it isn't you</h2>
+
+<ul>
+<li><strong>Message a bot that's always there.</strong> @BotFather, Telegram's own bot for making bots, is a good control. If it answers and yours doesn't, your connection and account are fine.</li>
+<li><strong>Look for a Start button.</strong> A bot can't write first. Telegram's rule is that a user must "send them a message first", so a chat you've only opened, without pressing Start, stays empty.</li>
+<li><strong>In a group, tag the command.</strong> By default bots in groups "only see messages that are meant for them", and the member list then says "has no access to messages" next to the bot (<a href="https://telegram.org/faq" rel="noopener">Telegram FAQ</a>). A plain question in the group won't reach it. Try <code>/help@botname</code>, or reply to one of the bot's own messages.</li>
+<li><strong>Scroll up after pressing a button.</strong> Many bots answer a button by changing the message it sits on, so nothing new appears at the bottom. I got this wrong myself: I called one anonymous chat bot dead twice, in September and October, because my script only watched for new messages. It had been answering all along by editing the old one.</li>
+<li><strong>Check the exact username.</strong> Popular bots have copies with nearly the same name. Compare the handle letter by letter with the one on the bot's website or in the post that sent you there.</li>
+</ul>
+
+<h2>Why there are so many dead bots</h2>
+
+<p>Telegram doesn't make or run most bots. Its FAQ answers "Are bots made by Telegram?" with a plain no: they're made by third-party developers. A bot is an account connected to a program on somebody's computer. When that person stops paying for the server or loses interest, the program stops, but the account, the name and the picture stay exactly where they were. They still turn up in search too, which is how I found so many of them.</p>
+
+<p>Nobody necessarily tells the developer, either. Telegram does send alerts when a bot stops replying properly, but it says it checks "popular bots (~300 requests per minute, this value may change in the future)" (<a href="https://core.telegram.org/bots/features#status-alerts" rel="noopener">Status alerts</a>). A small bot can go quiet and its owner may be the last to notice. If the bot's description names a contact or a channel, a short message there is the one thing that might bring it back.</p>
+
+<h2>If it's your own bot</h2>
+
+<p>This page is for people using bots, but the same two facts help if you run one. First, check that your program is actually running and collecting updates; if it was down for more than a day, the missed messages are gone and users have to write again. Second, don't wait for Telegram to warn you. Unless you get hundreds of requests a minute, set up your own check, for example an uptime monitor that your program has to ping every few minutes and that emails you when the pings stop.</p>
+
+<h2>Finding one that works</h2>
+
+<p>If the bot you wanted is dead, there's usually another that does the same job. These are lists where I tried each bot and wrote down what it did:</p>
+
+<ul>
+<li><a href="/blog/telegram-anonymous-chat-bots-tested-2026/">Anonymous chat bots</a>, retested in December</li>
+<li><a href="/blog/i-messaged-18-telegram-game-bots/">Game bots for groups</a> and <a href="/blog/telegram-games-for-2-players/">games for two</a></li>
+<li><a href="/blog/telegram-file-to-link-bots-2026/">File to link bots</a> and <a href="/blog/telegram-download-bots-tested-2026/">download bots</a></li>
+<li><a href="/blog/telegram-reminder-bots-2026/">Reminder bots</a>, including Skeddy from the screenshot</li>
+<li><a href="/blog/telegram-music-bots-2026/">Music bots</a></li>
+</ul>
+
+<p>When you search yourself, open the results and pick the ones with a user count first. On my numbers that takes you from worse than a coin flip to about nine in ten.</p>
+
+<h2>FAQ</h2>
+
+<details><summary>Why is my Telegram bot not responding to /start?</summary>
+<p>Most often because the program behind it has stopped. Of 2,313 bots I messaged between September and December 2026, 52% didn't answer /start within a day. Check with @BotFather that your own account is fine, then try the bot once more the next day.</p></details>
+
+<details><summary>How long should a Telegram bot take to reply?</summary>
+<p>About a second. In 212 timed tests nine out of ten replies came within about a second and the slowest took just over four. If nothing has come after 15 seconds, the chance of an answer later that day was about 2%.</p></details>
+
+<details><summary>Do two ticks mean the bot has read my message?</summary>
+<p>No. All 1,202 silent bots I checked show my message with two ticks. The ticks don't tell you whether the bot's program is running.</p></details>
+
+<details><summary>How can I tell if a Telegram bot is still active?</summary>
+<p>Look under its name in the chat. Bots showing 1,000 or more users answered 94% of the time in my tests. Bots showing only the word "bot" answered 39% of the time.</p></details>
+
+<details><summary>Will a bot answer my old message when it comes back online?</summary>
+<p>Only if it comes back within a day. Telegram's documentation says waiting updates are not kept longer than 24 hours, so after that you need to send the message again.</p></details>
+
+<div class="cta-box">
+<h3>Want one that answers?</h3>
+<p>The free Party Game runs inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=notresponding">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-bot-directories-tested-2026/">Telegram Bot Directories Tested: 6 of 16 Are Dead</a></li>
+<li><a href="/blog/telegram-who-viewed-my-profile-bots-2026/">Who Viewed My Telegram Profile? I Tested 32 Bots</a></li>
+<li><a href="/blog/telegram-bots-for-groups-2026/">Telegram Bots for Groups: I Opened 115, Only 20 Work</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+<p class="legal-links" style="margin-top:8px"><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/refund/">Refunds</a> &middot; Support: <a href="mailto:support@charliemorrison.dev">support@charliemorrison.dev</a></p>
+</footer>
+</body>
+</html>

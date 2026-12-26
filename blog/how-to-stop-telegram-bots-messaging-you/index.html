@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SE8T01PLBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-SE8T01PLBJ",{send_page_view:true,linker:{domains:["charliemorrison.dev","botcraftgroup.com"]}});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Stop Telegram Bots From Messaging You: What Works</title>
+<meta name="description" content="180 of 985 Telegram bots kept writing to me without being asked. Blocking is the fix, /stop often is not. How to do it, and what I measured in 30 days.">
+<meta name="keywords" content="how to stop telegram bots from messaging, telegram bots keep messaging me, stop telegram bot messages, block telegram bot, unsubscribe from telegram bot">
+<link rel="canonical" href="https://charliemorrison.dev/blog/how-to-stop-telegram-bots-messaging-you/">
+<meta property="og:title" content="How to Stop Telegram Bots From Messaging You: What Works">
+<meta property="og:description" content="I counted 30 days of messages from bots I had tried once: 1,631 of them, from casinos to fake admirers. What stops them and what does not.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://charliemorrison.dev/blog/how-to-stop-telegram-bots-messaging-you/telegram-bot-menu-block-user.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Stop Telegram Bots From Messaging You: What Works", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://charliemorrison.dev/blog/how-to-stop-telegram-bots-messaging-you/telegram-bot-menu-block-user.png", "author": {"@type": "Person", "name": "Charlie Morrison", "url": "https://charliemorrison.dev/about/"}, "publisher": {"@type": "Organization", "name": "Charlie Morrison Digital"}, "mainEntityOfPage": "https://charliemorrison.dev/blog/how-to-stop-telegram-bots-messaging-you/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I stop a Telegram bot from messaging me?", "acceptedAnswer": {"@type": "Answer", "text": "Block it. Open the chat, open the three-dot menu and press Block user, or Stop Bot in the bot's profile. In my test none of the ten bots I blocked wrote again in the next two days, while all ten I left alone did."}}, {"@type": "Question", "name": "Can I stop a bot without blocking it?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Look in /help or /settings for a notifications switch. Only 3 of the 180 bots that wrote to me unasked mentioned one in their messages. Mute hides the sound but the messages still arrive."}}, {"@type": "Question", "name": "Does /stop work on Telegram bots?", "acceptedAnswer": {"@type": "Answer", "text": "You can't rely on it. It isn't one of Telegram's standard bot commands, and 19 of 40 bots that got it from me were still writing weeks later."}}, {"@type": "Question", "name": "Why do Telegram bots keep messaging me?", "acceptedAnswer": {"@type": "Answer", "text": "Because you pressed Start once, and that permission doesn't run out. Sending to all users is free for the bot's owner, so some of them sell the space to advertisers."}}, {"@type": "Question", "name": "Can I use a bot again after blocking it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open the chat and press the Start button at the bottom. I did that with one of my ten: the message field came back and the bot answered within five seconds. The old messages are still there, and the bot can write to you again from that moment."}}]}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.8}
+nav{background:#1a1a2e;padding:12px 20px}nav a{color:#fff;text-decoration:none;font-weight:600}
+article{max-width:720px;margin:40px auto;padding:0 20px}
+h1{font-size:2em;margin-bottom:8px;line-height:1.3}
+.meta{color:#999;margin-bottom:32px}
+.meta a{color:#667eea;text-decoration:none}
+h2{font-size:1.4em;margin:32px 0 12px;color:#1a1a2e}
+h3{font-size:1.15em;margin:20px 0 8px;color:#333}
+p{margin-bottom:16px;color:#333}
+ul,ol{margin:0 0 16px 24px;color:#333}
+li{margin-bottom:8px}
+a{color:#667eea}
+code{background:#f1f3f5;padding:2px 6px;border-radius:4px;font-size:.92em}
+blockquote{border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 18px;margin:20px 0;border-radius:0 8px 8px 0;color:#334155}
+.cta-box{background:linear-gradient(135deg,#667eea10,#764ba210);border:2px solid #667eea;border-radius:12px;padding:24px;margin:32px 0;text-align:center}
+.cta-box h3{margin-bottom:8px;color:#764ba2}
+.cta-box a{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;margin-top:12px}
+.cta-box .alt{display:block;margin-top:14px;font-size:.9em;color:#666}
+.cta-box.pack{background:linear-gradient(135deg,#f6ad5510,#dd6b2010);border-color:#dd6b20}
+.cta-box.pack h3{color:#c05621}
+.cta-box.pack a{background:linear-gradient(135deg,#f6ad55,#dd6b20)}
+.cta-box .alt a{background:none;color:#667eea;padding:0;font-weight:600;display:inline;margin:0}
+.cta-box.pack .alt a{background:none;color:#c05621}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb}
+figcaption{color:#777;font-size:.9em;margin-top:8px;text-align:center}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95em}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8f9fa}
+td.yes{color:#2b8a3e;font-weight:600;white-space:nowrap}
+td.no{color:#c92a2a;font-weight:600;white-space:nowrap}
+td.mid{color:#b45309;font-weight:600;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:560px){
+h1{font-size:1.6em}
+/* Multi-column tables cannot fit 375px: the last column renders off-screen
+   behind a scroll nobody can see. Stack each row into a labelled card. */
+table{font-size:.92em;margin:16px 0;border:0}
+table thead{position:absolute;left:-9999px}
+table tr{display:block;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:14px;padding:4px 0}
+table td{display:block;width:auto;border:0;padding:6px 14px}
+table td::before{content:attr(data-l);display:block;font-size:.74em;text-transform:uppercase;letter-spacing:.05em;color:#8b8b96;margin-bottom:1px}
+td.yes,td.no,td.mid{white-space:normal}
+}
+.note{background:#fffbea;border-left:4px solid #f0c000;padding:14px 18px;border-radius:8px;margin:24px 0;font-size:.96em}
+.back{display:inline-block;margin-top:32px;color:#667eea;text-decoration:none}
+footer{background:#1a1a2e;color:#999;text-align:center;padding:30px 20px;margin-top:60px}footer p{color:#999}footer a{color:#667eea;text-decoration:none}
+.faq details{border:1px solid #e5e7eb;border-radius:10px;padding:12px 16px;margin-bottom:10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<nav><a href="/">Charlie Morrison Digital</a></nav>
+<article>
+<h1>How to Stop Telegram Bots From Messaging You: What Works</h1>
+<p class="meta">By <a href="/about/">Charlie Morrison</a> &middot; 26 December 2026 (messages from 24 November to 23 December 2026)</p>
+
+<p>You tried a bot once, maybe months ago, and it still writes to you. A "new gift", a casino, a stranger who "likes you". You never asked for any of it.</p>
+
+<p><strong>The short answer: block the bot.</strong> Open the chat, open the menu with the three dots, press <strong>Block user</strong>. You can undo it any time by pressing Start again. Don't count on <code>/stop</code>, and don't expect Mute to stop anything except the sound.</p>
+
+<p>I test Telegram bots for this blog, so my account is a good place to study this. I went through 30 days of my own bot chats and counted who writes without being asked, what they send, and what makes them stop.</p>
+
+<h2>How to block a Telegram bot</h2>
+
+<ol>
+<li>Open the chat with the bot.</li>
+<li>Open the menu: the three dots at the top right. In some apps the button is in the bot's profile instead, so tap its name.</li>
+<li>Press <strong>Block user</strong>, or <strong>Stop Bot</strong> if your app calls it that.</li>
+</ol>
+
+<p>Telegram's own FAQ gives the same advice: "If you don't want a bot to send you messages, feel free to block it &ndash; same as you would block a human user. Some Telegram clients have a 'Stop Bot' button right in the bot's profile" (<a href="https://telegram.org/faq" rel="noopener">Telegram FAQ</a>).</p>
+
+<figure><img src="telegram-bot-menu-block-user.png" alt="Telegram chat with a music bot that shows 1,046,941 users: casino buttons in the chat and the open three-dot menu with Mute, Block user, Report, Clear history and Delete Chat" width="900" height="760" loading="lazy"><figcaption>A music bot with more than a million users, on 24 December. Its last messages to me are a casino and a "free gift". The button you want is Block user.</figcaption></figure>
+
+<p>I tried it on the worst offenders. On 24 December I took 20 bots that had written to me on at least five days of the previous week, picked ten at random and blocked them. The other ten I left alone. Two days later, <strong>none of the ten blocked bots had written again</strong>. All ten of the others had.</p>
+
+<figure><img src="telegram-blocked-bot-start-button.png" alt="Telegram chat with a blocked bot: the last message is a casino advert from 23 December and the message field is replaced by one wide START button" width="896" height="460" loading="lazy"><figcaption>One of the ten after blocking. The message field is gone and there's a START button in its place. Pressing it lets the bot write to you again.</figcaption></figure>
+
+<h2>What doesn't stop them</h2>
+
+<h3>/stop</h3>
+
+<p>It feels like it should work, because <code>/start</code> does. But Telegram asks developers to support only three common commands: <code>/start</code>, <code>/help</code> and <code>/settings</code> (<a href="https://core.telegram.org/bots/features#global-commands" rel="noopener">Global Commands</a>). <code>/stop</code> isn't on that list, so every bot decides for itself what it means.</p>
+
+<p>I opened the command menus of the 180 bots that wrote to me. Only 21 list <code>/stop</code> at all. In 17 of those it ends your chat with a stranger or the search for one. In exactly two it means what you'd hope: "Stop receiving notifications about new games" and "Don't message me".</p>
+
+<p>In my tests I send <code>/stop</code> to many bots when I'm done with them. Forty of those had already been writing to me before that. <strong>Nineteen of the forty, 48%, were still writing weeks later.</strong> The other 21 went quiet, but I can't give <code>/stop</code> the credit: bots also go quiet by themselves, and I had no second group to compare with.</p>
+
+<h3>Mute</h3>
+
+<p>Mute turns off the notification. The messages keep arriving, the chat keeps climbing to the top of your list, and the unread counter keeps growing. It's the right choice for a bot you actually use and only want quieter.</p>
+
+<h3>Looking for an unsubscribe link</h3>
+
+<p>I searched the full text and the buttons of all 1,631 messages for words like "unsubscribe" and "turn off" in English, Russian and Ukrainian, and checked every hit by hand. Of the 180 bots, <strong>three</strong> told me in the message how to turn it off: a Russian Wordle bot (<code>/mute</code>), a music player ("Unsubscribe from updates") and a chat bot ("Turn off notifications").</p>
+
+<p>The FAQ is more hopeful here. It says "most bot developers offer commands that silence the bot, check its /help for clues". Among my 180 I found four with a command in the menu that is clearly about messages to you. Three more have <code>/unsubscribe</code>, described only as "cancel subscription", which could just as well mean a paid plan. I didn't ask all 180 for their <code>/help</code> text, so there may be a few more hidden there. Have a look if you like the bot. If you don't, blocking is quicker.</p>
+
+<h3>Deleting the chat</h3>
+
+<p>I didn't test this one, because deleting would have wiped the chats I'm counting. In 2022 somebody reported to Telegram that after deleting a bot's chat "it comes back and sends you messages again", and that report is now marked as fixed (<a href="https://bugs.telegram.org/c/16274" rel="noopener">Telegram's bug tracker</a>). If you want to be sure, block first and delete second.</p>
+
+<h2>How many bots do this?</h2>
+
+<p>I looked at 985 bots that had answered me at some point since September. In the 30 days from 24 November to 23 December, <strong>180 of them, 18%, wrote to me without being asked</strong>. Together they sent 1,631 messages, about 54 a day.</p>
+
+<p>"Without being asked" is strict here. I only counted a message if I'd sent that bot nothing in the 24 hours before it. Bots whose job is to write later, such as reminders, price alerts and news feeds, are left out completely.</p>
+
+<p>Most of the 180 are not that bad. A third of them wrote once in the whole month, and the middle one wrote four times. The trouble is at the other end: 46 bots wrote ten times or more, and the busiest sent 88 messages, nearly three a day.</p>
+
+<table>
+<thead><tr><th>Kind of bot</th><th>Bots</th><th>Wrote unasked</th></tr></thead>
+<tr><td data-l="Kind of bot">Anonymous chat</td><td data-l="Bots">44</td><td class="no" data-l="Wrote unasked">24 (55%)</td></tr>
+<tr><td data-l="Kind of bot">Deleted messages savers</td><td data-l="Bots">17</td><td class="no" data-l="Wrote unasked">9 (53%)</td></tr>
+<tr><td data-l="Kind of bot">English learning</td><td data-l="Bots">49</td><td class="no" data-l="Wrote unasked">19 (39%)</td></tr>
+<tr><td data-l="Kind of bot">AI chat and pictures</td><td data-l="Bots">61</td><td class="mid" data-l="Wrote unasked">17 (28%)</td></tr>
+<tr><td data-l="Kind of bot">Music</td><td data-l="Bots">68</td><td class="mid" data-l="Wrote unasked">15 (22%)</td></tr>
+<tr><td data-l="Kind of bot">PDF tools</td><td data-l="Bots">30</td><td class="yes" data-l="Wrote unasked">2 (7%)</td></tr>
+<tr><td data-l="Kind of bot">QR codes</td><td data-l="Bots">20</td><td class="yes" data-l="Wrote unasked">1 (5%)</td></tr>
+<tr><td data-l="Kind of bot">Word games</td><td data-l="Bots">21</td><td class="yes" data-l="Wrote unasked">1 (5%)</td></tr>
+</table>
+
+<p>The groups are small, so read them as a rough order. Still, the pattern makes sense. A tool you use for ten seconds has little to say afterwards. A chat bot needs you to come back, or the next stranger has nobody to talk to.</p>
+
+<p>A big user count doesn't protect you either. Of the bots with 100,000 or more monthly users, 24% wrote unasked. Of the ones too small to show a number, 13% did.</p>
+
+<h2>What they send</h2>
+
+<p>About a third of the messages, 540 of 1,631, had a link or a name in them that wasn't the bot's own. The bot you once used to find a song is renting out its place in your chat list.</p>
+
+<ul>
+<li><strong>Casinos and betting.</strong> 265 messages, 16%, from 23 bots. About half came from music bots: "a licensed casino has appeared in Telegram", free spins, a teddy bear from a "free pack".</li>
+<li><strong>The same advert from different bots.</strong> 35 bots sent me texts that at least one other bot had sent too. One casino advert arrived from seven bots. So blocking one won't end that advert, because the others are still open.</li>
+<li><strong>Messages dressed up as a person.</strong> A music bot wrote "@charliemorrison is this you in the photo?" and added a made-up file name with my first name in it. Another one told me again and again that I had a new anonymous message. An anonymous chat bot sent "I'm home alone, shall we play?" and, two days earlier, "somebody just leaked your photos". None of it came from somebody who knows me.</li>
+<li><strong>Plain "come back" notes.</strong> Word of the day, "your lesson is waiting", Black Friday, new features. Annoying, but honest about who's writing.</li>
+</ul>
+
+<p>The third kind is the one to be careful with. The bot knows your first name and your username, because Telegram shows it those as soon as you press Start (I tested <a href="/blog/anonymous-telegram-bots-see-your-username/">what a bot can see about you</a>). A message with your name in it proves nothing. Don't open the link and don't press the button, just block.</p>
+
+<h2>Why are bots allowed to do this?</h2>
+
+<p>A bot can't write to you first. You have to press Start, and that one press has no end date. After that, Telegram's documentation says bots "are able to message their users at no cost", up to about 30 messages a second across all users (<a href="https://core.telegram.org/bots/faq#broadcasting-to-users" rel="noopener">Bots FAQ</a>). Sending an advert to everybody who ever pressed Start costs next to nothing.</p>
+
+<p>On paper there's a limit. The rules every bot developer agrees to say a bot "must not harass or spam users with unsolicited messages" (<a href="https://telegram.org/tos/bot-developers" rel="noopener">section 5.2</a>). If a bot sends scams or pretends to be a person, use <strong>Report</strong> in the same menu before you block it.</p>
+
+<h2>A five-minute clean-up</h2>
+
+<ol>
+<li>Type "bot" in Telegram's search, or scroll your list and look for chats you don't remember.</li>
+<li>For each one ask a single question: did I use it this month?</li>
+<li>If not, block it. You lose nothing, because Start brings it back.</li>
+<li>If you do use it but it talks too much, try <code>/settings</code> or <code>/help</code> first, then Mute.</li>
+<li>Next time you try a new bot for one small job, block it when the job is done.</li>
+</ol>
+
+<p>That last habit helps the most. The bots that write to me are nearly all ones I needed once.</p>
+
+<h2>How I counted</h2>
+
+<p>One account, mine. The bots come from about 45 topics I've tested since September, mostly found with English search words, and most of them got one <code>/start</code> and a short test. I bought nothing and joined no channels for them. Someone who uses other bots, or other languages, will see a different mix, and one month that includes Black Friday and the days before Christmas is probably louder than most.</p>
+
+<p>I sorted the messages with a word list and then read samples from all 180 senders by hand. The first word list was wrong in both directions: it called quiz scores gambling and missed cockfight betting in Tagalog. The numbers above are from after that check.</p>
+
+<h2>FAQ</h2>
+
+<details><summary>How do I stop a Telegram bot from messaging me?</summary>
+<p>Block it. Open the chat, open the three-dot menu and press Block user, or Stop Bot in the bot's profile. In my test none of the ten bots I blocked wrote again in the next two days, while all ten I left alone did.</p></details>
+
+<details><summary>Can I stop a bot without blocking it?</summary>
+<p>Sometimes. Look in /help or /settings for a notifications switch. Only 3 of the 180 bots that wrote to me unasked mentioned one in their messages. Mute hides the sound but the messages still arrive.</p></details>
+
+<details><summary>Does /stop work on Telegram bots?</summary>
+<p>You can't rely on it. It isn't one of Telegram's standard bot commands, and 19 of 40 bots that got it from me were still writing weeks later.</p></details>
+
+<details><summary>Why do Telegram bots keep messaging me?</summary>
+<p>Because you pressed Start once, and that permission doesn't run out. Sending to all users is free for the bot's owner, so some of them sell the space to advertisers.</p></details>
+
+<details><summary>Can I use a bot again after blocking it?</summary>
+<p>Yes. Open the chat and press the Start button at the bottom. I did that with one of my ten: the message field came back and the bot answered within five seconds. The old messages are still there, and the bot can write to you again from that moment.</p></details>
+
+<div class="cta-box">
+<h3>A game that doesn't write to you</h3>
+<p>The free Party Game opens inside Telegram as a mini app: quick rounds for a group, no account to connect and nothing to install.</p>
+<a href="https://t.me/charlie_party_bot/partygame?startapp=stopbots">Open the Party Game</a>
+</div>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="/blog/telegram-bot-not-responding/">Telegram Bot Not Responding? Half of 2,313 Never Answered</a></li>
+<li><a href="/blog/anonymous-telegram-bots-see-your-username/">What an anonymous Telegram bot can see about you</a></li>
+<li><a href="/blog/telegram-anonymous-chat-bots-tested-2026/">Telegram anonymous chat bots, tested</a></li>
+</ul>
+
+
+<p><a class="back" href="/blog/">&larr; Back to all posts</a></p>
+
+</article>
+<footer>
+<p>&copy; 2026 <a href="/">Charlie Morrison Digital</a> &middot; <a href="/about/">About</a> &middot; <a href="/blog/">Blog</a></p>
+<p class="legal-links" style="margin-top:8px"><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/refund/">Refunds</a> &middot; Support: <a href="mailto:support@charliemorrison.dev">support@charliemorrison.dev</a></p>
+</footer>
+</body>
+</html>

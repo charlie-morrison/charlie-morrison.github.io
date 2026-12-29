@@ -280,7 +280,7 @@ function maybeShowPackCta() {
 }
 
 function openPack() {
-  const url = 'https://charliemorrison.lemonsqueezy.com/checkout/buy/c7bd4341-6eb3-4acc-b8e1-7946e1413b98'
+  const url = 'https://www.creem.io/payment/prod_7BxsYSlSSFWxMlAP7kuCl3'
             + '?utm_source=miniapp&utm_medium=summary&utm_campaign=telegram&utm_content=party_game';
   try { gtag('event', 'pack_cta_click', { rounds: sessionStats.total, surface: inTelegram ? 'telegram' : 'browser' }); } catch (e) {}
   if (tg?.openLink) tg.openLink(url); else window.open(url, '_blank');

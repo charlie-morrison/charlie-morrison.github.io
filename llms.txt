@@ -34,14 +34,13 @@
 - [Interview Prep Generator](https://charliemorrison.dev/interview-prep): Question banks per role + STAR-template responses.
 - [Salary Negotiation Generator](https://charliemorrison.dev/salary-negotiation): Counter-offer scripts with anchoring data.
 
-## Products (Lemon Squeezy)
+## Products (checkout by Creem)
 
-- [Social Media AI Mastery](https://charliemorrison.lemonsqueezy.com): AI prompt pack for social media (LinkedIn, X, Instagram, TikTok, YouTube).
-- [Job Search AI Toolkit](https://charliemorrison.lemonsqueezy.com): AI prompt pack for resume, cover letter, interview prep, follow-up, salary negotiation.
-- [AI Developer Toolkit](https://charliemorrison.lemonsqueezy.com): AI prompt pack for developers (code review, debugging, architecture, learning).
+- [Social Media AI Mastery](https://www.creem.io/payment/prod_7c3me7WMgso3gin6xjPGd8): AI prompt pack for social media (LinkedIn, X, Instagram, TikTok, YouTube).
+- [Job Search AI Toolkit](https://www.creem.io/payment/prod_4EfSaYuN6q0mJe110Kdx5j): AI prompt pack for resume, cover letter, interview prep, follow-up, salary negotiation.
+- [AI Developer Toolkit](https://www.creem.io/payment/prod_5TQ2M05hAbiXGJmZnaI0tr): AI prompt pack for developers (code review, debugging, architecture, learning).
 
 ## Optional
 
 - [Sitemap (XML)](https://charliemorrison.dev/sitemap.xml): Machine-readable URL list.
 - [GitHub: charlie-morrison](https://github.com/charlie-morrison): Open-source repos for prompt packs and tools.
-- [Dev.to: charliemorrison](https://dev.to/charliemorrison): Cross-posted articles with canonical pointing back to this domain.

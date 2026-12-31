@@ -31,7 +31,8 @@ jobs:
               continue
             fi
             path=$(dirname "$dir" | sed 's|^\./||')
-            lastmod=$(git log -1 --format='%ci' -- "$dir" 2>/dev/null | cut -d' ' -f1)
+            # a commit marked [no-lastmod] (link labels, tracking) is not a content change for the reader
+            lastmod=$(git log -1 --invert-grep --grep='\[no-lastmod\]' --format='%ci' -- "$dir" 2>/dev/null | cut -d' ' -f1)
             if [ -z "$lastmod" ]; then
               lastmod="$TODAY"
             fi

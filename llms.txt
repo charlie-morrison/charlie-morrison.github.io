@@ -36,9 +36,9 @@
 
 ## Products (checkout by Creem)
 
-- [Social Media AI Mastery](https://www.creem.io/payment/prod_7c3me7WMgso3gin6xjPGd8): AI prompt pack for social media (LinkedIn, X, Instagram, TikTok, YouTube).
-- [Job Search AI Toolkit](https://www.creem.io/payment/prod_4EfSaYuN6q0mJe110Kdx5j): AI prompt pack for resume, cover letter, interview prep, follow-up, salary negotiation.
-- [AI Developer Toolkit](https://www.creem.io/payment/prod_5TQ2M05hAbiXGJmZnaI0tr): AI prompt pack for developers (code review, debugging, architecture, learning).
+- [Social Media AI Mastery](https://www.creem.io/payment/prod_7c3me7WMgso3gin6xjPGd8?metadata%5Bsrc%5D=site-llms-txt): AI prompt pack for social media (LinkedIn, X, Instagram, TikTok, YouTube).
+- [Job Search AI Toolkit](https://www.creem.io/payment/prod_4EfSaYuN6q0mJe110Kdx5j?metadata%5Bsrc%5D=site-llms-txt): AI prompt pack for resume, cover letter, interview prep, follow-up, salary negotiation.
+- [AI Developer Toolkit](https://www.creem.io/payment/prod_5TQ2M05hAbiXGJmZnaI0tr?metadata%5Bsrc%5D=site-llms-txt): AI prompt pack for developers (code review, debugging, architecture, learning).
 
 ## Optional
 

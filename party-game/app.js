@@ -281,7 +281,7 @@ function maybeShowPackCta() {
 
 function openPack() {
   const url = 'https://www.creem.io/payment/prod_7BxsYSlSSFWxMlAP7kuCl3'
-            + '?utm_source=miniapp&utm_medium=summary&utm_campaign=telegram&utm_content=party_game';
+            + '?utm_source=miniapp&utm_medium=summary&utm_campaign=telegram&utm_content=party_game&metadata%5Bsrc%5D=site-party-game';
   try { gtag('event', 'pack_cta_click', { rounds: sessionStats.total, surface: inTelegram ? 'telegram' : 'browser' }); } catch (e) {}
   if (tg?.openLink) tg.openLink(url); else window.open(url, '_blank');
 }

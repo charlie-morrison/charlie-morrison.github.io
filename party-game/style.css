@@ -368,6 +368,9 @@ h1 { font-size: 2em; margin: 20px 0 4px; }
   transition: all 0.2s;
 }
 .pack-cta-btn:active { transform: scale(0.97); }
+.pack-fallback { display: none; margin-top: 12px; font-size: 0.85em; line-height: 1.5; color: var(--hint); }
+.pack-fallback.visible { display: block; }
+.pack-fallback a, .pack-fallback button { color: var(--btn); font: inherit; background: none; border: 0; padding: 4px 0; text-decoration: underline; cursor: pointer; }
 
 /* Menu footer links back to the site. Quiet by design: the game is the point,
    these are the exit for someone who wants the written version. */

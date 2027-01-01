@@ -279,11 +279,49 @@ function maybeShowPackCta() {
   }
 }
 
+const PACK_URL = 'https://www.creem.io/payment/prod_7BxsYSlSSFWxMlAP7kuCl3'
+               + '?utm_source=miniapp&utm_medium=summary&utm_campaign=telegram&utm_content=party_game&metadata%5Bsrc%5D=site-party-game';
+
+// 2027-01-01: one iPhone player tapped this button 24 times in three sessions and
+// nothing was bought. Our side hands Telegram the right link (checked with the iOS
+// bridge emulated) and the checkout loads, so we could not tell whether the browser
+// ever opened. Hence two things: after a tap a plain link + "copy" appear as a second
+// way through, and one event says whether the player left the app within 5 s.
+// On desktop the app stays visible when a browser opens, so read it for mobile only.
 function openPack() {
-  const url = 'https://www.creem.io/payment/prod_7BxsYSlSSFWxMlAP7kuCl3'
-            + '?utm_source=miniapp&utm_medium=summary&utm_campaign=telegram&utm_content=party_game&metadata%5Bsrc%5D=site-party-game';
   try { gtag('event', 'pack_cta_click', { rounds: sessionStats.total, surface: inTelegram ? 'telegram' : 'browser' }); } catch (e) {}
-  if (tg?.openLink) tg.openLink(url); else window.open(url, '_blank');
+  watchCheckoutOpen();
+  if (tg?.openLink) tg.openLink(PACK_URL); else window.open(PACK_URL, '_blank');
+  document.getElementById('pack-fallback')?.classList.add('visible');
+}
+
+let checkoutWatch = null;
+function watchCheckoutOpen() {
+  if (checkoutWatch) return;              // one verdict per burst of taps
+  const done = (name) => {
+    document.removeEventListener('visibilitychange', onHide);
+    clearTimeout(checkoutWatch);
+    checkoutWatch = null;
+    try { gtag('event', name, { surface: inTelegram ? 'telegram' : 'browser', platform: tg?.platform || 'none' }); } catch (e) {}
+  };
+  const onHide = () => { if (document.visibilityState === 'hidden') done('pack_checkout_left'); };
+  document.addEventListener('visibilitychange', onHide);
+  checkoutWatch = setTimeout(() => done('pack_checkout_stayed'), 5000);
+}
+
+function copyPackLink(btn) {
+  const ok = () => { btn.textContent = 'Copied'; };
+  const old = () => {
+    const t = document.createElement('textarea');
+    t.value = PACK_URL;
+    document.body.appendChild(t);
+    t.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch (e) {}
+    t.remove();
+    if (copied) ok(); else btn.textContent = 'Hold the link above to copy it';
+  };
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(PACK_URL).then(ok, old); else old();
 }
 
 function continueGame() {

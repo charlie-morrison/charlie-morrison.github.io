@@ -34,7 +34,7 @@ gtag('config','G-SE8T01PLBJ');
      party: +3 s of blank screen at a 3 s SDK delay (measured 2026-09-27), at the
      exact stage where 2 of 4 players left without tapping a game. -->
 <script async src='//libtl.com/sdk.js' data-zone='10917064' data-sdk='show_10917064'></script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20270101">
 </head>
 <body>
 <div id="app">
@@ -135,13 +135,16 @@ gtag('config','G-SE8T01PLBJ');
         <div class="pack-cta-title">Running out of questions?</div>
         <div class="pack-cta-body">255 more prompts written for a group chat, not a living room — sent as polls so the first answer can't anchor everyone, with spoiler reveals and reply threads.</div>
         <button class="pack-cta-btn" onclick="openPack()">Get the Party Pack — $9.99</button>
+        <div id="pack-fallback" class="pack-fallback">The checkout opens in your browser. Nothing happened?
+          <a href="https://www.creem.io/payment/prod_7BxsYSlSSFWxMlAP7kuCl3?utm_source=miniapp&amp;utm_medium=fallback&amp;utm_campaign=telegram&amp;utm_content=party_game&amp;metadata%5Bsrc%5D=site-party-game" target="_blank" rel="noopener">Open it here</a> or
+          <button type="button" onclick="copyPackLink(this)">copy the link</button>.</div>
       </div>
     </div>
   </div>
 </div>
 
 <script src="questions.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20270101"></script>
 <script>
 // Apply i18n to static HTML
 if (typeof i18n !== 'undefined') {
